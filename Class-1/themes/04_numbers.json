@@ -1,0 +1,123 @@
+{
+  "id": "numbers",
+  "title": "Numbers",
+  "emoji": "🔢",
+  "color": "#2F80ED",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "one",
+      "e": "1️⃣"
+    },
+    {
+      "w": "two",
+      "e": "2️⃣"
+    },
+    {
+      "w": "three",
+      "e": "3️⃣"
+    },
+    {
+      "w": "four",
+      "e": "4️⃣"
+    },
+    {
+      "w": "five",
+      "e": "5️⃣"
+    },
+    {
+      "w": "six",
+      "e": "6️⃣"
+    },
+    {
+      "w": "seven",
+      "e": "7️⃣"
+    },
+    {
+      "w": "eight",
+      "e": "8️⃣"
+    },
+    {
+      "w": "nine",
+      "e": "9️⃣"
+    },
+    {
+      "w": "ten",
+      "e": "🔟"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "one",
+      "options": [
+        "sun",
+        "cat",
+        "bed"
+      ],
+      "answer": "sun"
+    },
+    {
+      "word": "two",
+      "options": [
+        "shoe",
+        "pig",
+        "cup"
+      ],
+      "answer": "shoe"
+    },
+    {
+      "word": "three",
+      "options": [
+        "tree",
+        "hat",
+        "bus"
+      ],
+      "answer": "tree"
+    },
+    {
+      "word": "four",
+      "options": [
+        "door",
+        "pen",
+        "cat"
+      ],
+      "answer": "door"
+    },
+    {
+      "word": "six",
+      "options": [
+        "mix",
+        "hen",
+        "cup"
+      ],
+      "answer": "mix"
+    },
+    {
+      "word": "eight",
+      "options": [
+        "gate",
+        "pig",
+        "sun"
+      ],
+      "answer": "gate"
+    },
+    {
+      "word": "nine",
+      "options": [
+        "line",
+        "cat",
+        "bed"
+      ],
+      "answer": "line"
+    },
+    {
+      "word": "ten",
+      "options": [
+        "hen",
+        "sun",
+        "bus"
+      ],
+      "answer": "hen"
+    }
+  ]
+}

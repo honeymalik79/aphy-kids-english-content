@@ -1,0 +1,87 @@
+{
+  "id": "places",
+  "title": "Places",
+  "emoji": "🏫",
+  "color": "#56CCF2",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "school",
+      "e": "🏫"
+    },
+    {
+      "w": "hospital",
+      "e": "🏥"
+    },
+    {
+      "w": "shop",
+      "e": "🏪"
+    },
+    {
+      "w": "bank",
+      "e": "🏦"
+    },
+    {
+      "w": "park",
+      "e": "🏞️"
+    },
+    {
+      "w": "beach",
+      "e": "🏖️"
+    },
+    {
+      "w": "mountain",
+      "e": "⛰️"
+    },
+    {
+      "w": "bridge",
+      "e": "🌉"
+    },
+    {
+      "w": "castle",
+      "e": "🏰"
+    },
+    {
+      "w": "tent",
+      "e": "⛺"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "shop",
+      "options": [
+        "top",
+        "cat",
+        "bed"
+      ],
+      "answer": "top"
+    },
+    {
+      "word": "bank",
+      "options": [
+        "tank",
+        "pig",
+        "cup"
+      ],
+      "answer": "tank"
+    },
+    {
+      "word": "park",
+      "options": [
+        "dark",
+        "hen",
+        "sun"
+      ],
+      "answer": "dark"
+    },
+    {
+      "word": "tent",
+      "options": [
+        "bent",
+        "cat",
+        "bus"
+      ],
+      "answer": "bent"
+    }
+  ]
+}

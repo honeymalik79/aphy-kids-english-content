@@ -1,0 +1,11 @@
+{
+  "who":       {"label": "Who",       "tip": "Who questions ask about a person or an animal. Look for a name."},
+  "what":      {"label": "What",      "tip": "What questions ask about a thing or an event. Find that thing in the story."},
+  "where":     {"label": "Where",     "tip": "Where questions ask about a place. Look for words like in, on, at, to."},
+  "when":      {"label": "When",      "tip": "When questions ask about time. Look for day, night, today, then."},
+  "how":       {"label": "How",       "tip": "How questions ask in what way something happens, or how someone feels."},
+  "why":       {"label": "Why",       "tip": "Why questions ask for a reason. Look at what happened just before."},
+  "detail":    {"label": "Detail",    "tip": "Detail questions ask about numbers, colours and small facts. Read that sentence again."},
+  "sequence":  {"label": "Order",     "tip": "Think: what happened first, then next, and last?"},
+  "inference": {"label": "Think",     "tip": "The story does not say it, but you can work it out from the clues."}
+}

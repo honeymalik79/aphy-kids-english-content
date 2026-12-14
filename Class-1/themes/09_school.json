@@ -1,0 +1,92 @@
+{
+  "id": "school",
+  "title": "School things",
+  "emoji": "🎒",
+  "color": "#EB5757",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "book",
+      "e": "📖"
+    },
+    {
+      "w": "bag",
+      "e": "🎒"
+    },
+    {
+      "w": "pencil",
+      "e": "✏️"
+    },
+    {
+      "w": "pen",
+      "e": "🖊️"
+    },
+    {
+      "w": "ruler",
+      "e": "📏"
+    },
+    {
+      "w": "bell",
+      "e": "🔔"
+    },
+    {
+      "w": "clock",
+      "e": "⏰"
+    },
+    {
+      "w": "scissors",
+      "e": "✂️"
+    },
+    {
+      "w": "school",
+      "e": "🏫"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "book",
+      "options": [
+        "look",
+        "cat",
+        "bus"
+      ],
+      "answer": "look"
+    },
+    {
+      "word": "bell",
+      "options": [
+        "shell",
+        "pig",
+        "sun"
+      ],
+      "answer": "shell"
+    },
+    {
+      "word": "clock",
+      "options": [
+        "sock",
+        "hen",
+        "cup"
+      ],
+      "answer": "sock"
+    },
+    {
+      "word": "pen",
+      "options": [
+        "hen",
+        "sun",
+        "bus"
+      ],
+      "answer": "hen"
+    },
+    {
+      "word": "school",
+      "options": [
+        "pool",
+        "cat",
+        "bed"
+      ],
+      "answer": "pool"
+    }
+  ]
+}

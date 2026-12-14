@@ -1,0 +1,46 @@
+{
+  "id": "vegetables",
+  "title": "Vegetables",
+  "emoji": "🥕",
+  "color": "#3DAA5C",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "carrot",
+      "e": "🥕"
+    },
+    {
+      "w": "tomato",
+      "e": "🍅"
+    },
+    {
+      "w": "corn",
+      "e": "🌽"
+    },
+    {
+      "w": "potato",
+      "e": "🥔"
+    },
+    {
+      "w": "brinjal",
+      "e": "🍆"
+    },
+    {
+      "w": "cucumber",
+      "e": "🥒"
+    },
+    {
+      "w": "chilli",
+      "e": "🌶️"
+    },
+    {
+      "w": "mushroom",
+      "e": "🍄"
+    },
+    {
+      "w": "peanut",
+      "e": "🥜"
+    }
+  ],
+  "rhymes": []
+}

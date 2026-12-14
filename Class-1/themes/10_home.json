@@ -1,0 +1,109 @@
+{
+  "id": "home",
+  "title": "My home",
+  "emoji": "🏠",
+  "color": "#56CCF2",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "house",
+      "e": "🏠"
+    },
+    {
+      "w": "bed",
+      "e": "🛏️"
+    },
+    {
+      "w": "door",
+      "e": "🚪"
+    },
+    {
+      "w": "key",
+      "e": "🔑"
+    },
+    {
+      "w": "bulb",
+      "e": "💡"
+    },
+    {
+      "w": "bath",
+      "e": "🛁"
+    },
+    {
+      "w": "plate",
+      "e": "🍽️"
+    },
+    {
+      "w": "spoon",
+      "e": "🥄"
+    },
+    {
+      "w": "fork",
+      "e": "🍴"
+    },
+    {
+      "w": "cup",
+      "e": "☕"
+    },
+    {
+      "w": "sofa",
+      "e": "🛋️"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "house",
+      "options": [
+        "mouse",
+        "cat",
+        "bus"
+      ],
+      "answer": "mouse"
+    },
+    {
+      "word": "bed",
+      "options": [
+        "red",
+        "pig",
+        "cup"
+      ],
+      "answer": "red"
+    },
+    {
+      "word": "door",
+      "options": [
+        "floor",
+        "hen",
+        "sun"
+      ],
+      "answer": "floor"
+    },
+    {
+      "word": "bath",
+      "options": [
+        "path",
+        "cup",
+        "bed"
+      ],
+      "answer": "path"
+    },
+    {
+      "word": "key",
+      "options": [
+        "tree",
+        "pig",
+        "cap"
+      ],
+      "answer": "tree"
+    },
+    {
+      "word": "cup",
+      "options": [
+        "pup",
+        "cat",
+        "bed"
+      ],
+      "answer": "pup"
+    }
+  ]
+}

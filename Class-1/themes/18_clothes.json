@@ -1,0 +1,88 @@
+{
+  "id": "clothes",
+  "title": "Things we wear",
+  "emoji": "👕",
+  "color": "#EB5757",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "shirt",
+      "e": "👕"
+    },
+    {
+      "w": "jeans",
+      "e": "👖"
+    },
+    {
+      "w": "dress",
+      "e": "👗"
+    },
+    {
+      "w": "shoe",
+      "e": "👟"
+    },
+    {
+      "w": "hat",
+      "e": "🎩"
+    },
+    {
+      "w": "glasses",
+      "e": "👓"
+    },
+    {
+      "w": "crown",
+      "e": "👑"
+    },
+    {
+      "w": "ring",
+      "e": "💍"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "hat",
+      "options": [
+        "cat",
+        "pen",
+        "cup"
+      ],
+      "answer": "cat"
+    },
+    {
+      "word": "shoe",
+      "options": [
+        "blue",
+        "pig",
+        "bus"
+      ],
+      "answer": "blue"
+    },
+    {
+      "word": "ring",
+      "options": [
+        "king",
+        "hen",
+        "cup"
+      ],
+      "answer": "king"
+    },
+    {
+      "word": "shirt",
+      "options": [
+        "dirt",
+        "cat",
+        "bed"
+      ],
+      "answer": "dirt"
+    },
+    {
+      "word": "crown",
+      "options": [
+        "town",
+        "pig",
+        "sun"
+      ],
+      "answer": "town"
+    }
+  ]
+}

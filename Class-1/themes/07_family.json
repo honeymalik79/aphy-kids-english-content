@@ -1,0 +1,75 @@
+{
+  "id": "family",
+  "title": "My family",
+  "emoji": "👪",
+  "color": "#F2994A",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "mom",
+      "e": "👩"
+    },
+    {
+      "w": "dad",
+      "e": "👨"
+    },
+    {
+      "w": "baby",
+      "e": "👶"
+    },
+    {
+      "w": "boy",
+      "e": "👦"
+    },
+    {
+      "w": "girl",
+      "e": "👧"
+    },
+    {
+      "w": "grandpa",
+      "e": "👴"
+    },
+    {
+      "w": "grandma",
+      "e": "👵"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "dad",
+      "options": [
+        "sad",
+        "cup",
+        "pen"
+      ],
+      "answer": "sad"
+    },
+    {
+      "word": "boy",
+      "options": [
+        "toy",
+        "cat",
+        "bed"
+      ],
+      "answer": "toy"
+    },
+    {
+      "word": "girl",
+      "options": [
+        "curl",
+        "hen",
+        "sun"
+      ],
+      "answer": "curl"
+    },
+    {
+      "word": "baby",
+      "options": [
+        "maybe",
+        "pig",
+        "bus"
+      ],
+      "answer": "maybe"
+    }
+  ]
+}

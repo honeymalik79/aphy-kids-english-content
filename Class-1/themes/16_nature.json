@@ -1,0 +1,118 @@
+{
+  "id": "nature",
+  "title": "Nature and weather",
+  "emoji": "🌈",
+  "color": "#6FCF97",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "sun",
+      "e": "☀️"
+    },
+    {
+      "w": "moon",
+      "e": "🌙"
+    },
+    {
+      "w": "star",
+      "e": "⭐"
+    },
+    {
+      "w": "cloud",
+      "e": "☁️"
+    },
+    {
+      "w": "rain",
+      "e": "🌧️"
+    },
+    {
+      "w": "snow",
+      "e": "❄️"
+    },
+    {
+      "w": "tree",
+      "e": "🌳"
+    },
+    {
+      "w": "flower",
+      "e": "🌸"
+    },
+    {
+      "w": "rainbow",
+      "e": "🌈"
+    },
+    {
+      "w": "wind",
+      "e": "💨"
+    },
+    {
+      "w": "fire",
+      "e": "🔥"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "sun",
+      "options": [
+        "run",
+        "cat",
+        "bed"
+      ],
+      "answer": "run"
+    },
+    {
+      "word": "moon",
+      "options": [
+        "spoon",
+        "pig",
+        "cup"
+      ],
+      "answer": "spoon"
+    },
+    {
+      "word": "star",
+      "options": [
+        "car",
+        "hen",
+        "bus"
+      ],
+      "answer": "car"
+    },
+    {
+      "word": "rain",
+      "options": [
+        "train",
+        "cup",
+        "bed"
+      ],
+      "answer": "train"
+    },
+    {
+      "word": "cloud",
+      "options": [
+        "loud",
+        "pig",
+        "sun"
+      ],
+      "answer": "loud"
+    },
+    {
+      "word": "fire",
+      "options": [
+        "wire",
+        "cat",
+        "bed"
+      ],
+      "answer": "wire"
+    },
+    {
+      "word": "tree",
+      "options": [
+        "bee",
+        "pig",
+        "cup"
+      ],
+      "answer": "bee"
+    }
+  ]
+}

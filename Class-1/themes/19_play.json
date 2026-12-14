@@ -1,0 +1,96 @@
+{
+  "id": "play",
+  "title": "Play time",
+  "emoji": "🎈",
+  "color": "#F2C94C",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "ball",
+      "e": "⚽"
+    },
+    {
+      "w": "cricket",
+      "e": "🏏"
+    },
+    {
+      "w": "balloon",
+      "e": "🎈"
+    },
+    {
+      "w": "gift",
+      "e": "🎁"
+    },
+    {
+      "w": "game",
+      "e": "🎮"
+    },
+    {
+      "w": "dice",
+      "e": "🎲"
+    },
+    {
+      "w": "drum",
+      "e": "🥁"
+    },
+    {
+      "w": "guitar",
+      "e": "🎸"
+    },
+    {
+      "w": "piano",
+      "e": "🎹"
+    },
+    {
+      "w": "trophy",
+      "e": "🏆"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "ball",
+      "options": [
+        "wall",
+        "pig",
+        "cup"
+      ],
+      "answer": "wall"
+    },
+    {
+      "word": "game",
+      "options": [
+        "name",
+        "cat",
+        "bus"
+      ],
+      "answer": "name"
+    },
+    {
+      "word": "dice",
+      "options": [
+        "rice",
+        "hen",
+        "sun"
+      ],
+      "answer": "rice"
+    },
+    {
+      "word": "drum",
+      "options": [
+        "gum",
+        "cat",
+        "bed"
+      ],
+      "answer": "gum"
+    },
+    {
+      "word": "gift",
+      "options": [
+        "lift",
+        "pig",
+        "cup"
+      ],
+      "answer": "lift"
+    }
+  ]
+}

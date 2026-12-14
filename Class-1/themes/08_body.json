@@ -1,0 +1,84 @@
+{
+  "id": "body",
+  "title": "My body",
+  "emoji": "👀",
+  "color": "#9B51E0",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "eye",
+      "e": "👁️"
+    },
+    {
+      "w": "ear",
+      "e": "👂"
+    },
+    {
+      "w": "nose",
+      "e": "👃"
+    },
+    {
+      "w": "mouth",
+      "e": "👄"
+    },
+    {
+      "w": "hand",
+      "e": "✋"
+    },
+    {
+      "w": "arm",
+      "e": "💪"
+    },
+    {
+      "w": "tongue",
+      "e": "👅"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "ear",
+      "options": [
+        "deer",
+        "cat",
+        "bed"
+      ],
+      "answer": "deer"
+    },
+    {
+      "word": "nose",
+      "options": [
+        "rose",
+        "pig",
+        "cup"
+      ],
+      "answer": "rose"
+    },
+    {
+      "word": "hand",
+      "options": [
+        "sand",
+        "hen",
+        "bus"
+      ],
+      "answer": "sand"
+    },
+    {
+      "word": "arm",
+      "options": [
+        "farm",
+        "sun",
+        "pen"
+      ],
+      "answer": "farm"
+    },
+    {
+      "word": "eye",
+      "options": [
+        "pie",
+        "cup",
+        "bed"
+      ],
+      "answer": "pie"
+    }
+  ]
+}

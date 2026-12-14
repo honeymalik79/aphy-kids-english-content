@@ -1,0 +1,54 @@
+{
+  "id": "wild",
+  "title": "Wild animals",
+  "emoji": "🦒",
+  "color": "#C98B2B",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "elephant",
+      "e": "🐘"
+    },
+    {
+      "w": "monkey",
+      "e": "🐒"
+    },
+    {
+      "w": "giraffe",
+      "e": "🦒"
+    },
+    {
+      "w": "zebra",
+      "e": "🦓"
+    },
+    {
+      "w": "tiger",
+      "e": "🐯"
+    },
+    {
+      "w": "bear",
+      "e": "🐻"
+    },
+    {
+      "w": "panda",
+      "e": "🐼"
+    },
+    {
+      "w": "snake",
+      "e": "🐍"
+    },
+    {
+      "w": "rhino",
+      "e": "🦏"
+    },
+    {
+      "w": "camel",
+      "e": "🐪"
+    },
+    {
+      "w": "turtle",
+      "e": "🐢"
+    }
+  ],
+  "rhymes": []
+}

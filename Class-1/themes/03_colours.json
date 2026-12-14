@@ -1,0 +1,84 @@
+{
+  "id": "colours",
+  "title": "Colours",
+  "emoji": "🎨",
+  "color": "#E2457D",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "red",
+      "e": "❤️"
+    },
+    {
+      "w": "blue",
+      "e": "💙"
+    },
+    {
+      "w": "green",
+      "e": "💚"
+    },
+    {
+      "w": "yellow",
+      "e": "💛"
+    },
+    {
+      "w": "purple",
+      "e": "💜"
+    },
+    {
+      "w": "black",
+      "e": "🖤"
+    },
+    {
+      "w": "white",
+      "e": "⚪"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "red",
+      "options": [
+        "bed",
+        "cup",
+        "sun"
+      ],
+      "answer": "bed"
+    },
+    {
+      "word": "blue",
+      "options": [
+        "shoe",
+        "cat",
+        "bus"
+      ],
+      "answer": "shoe"
+    },
+    {
+      "word": "black",
+      "options": [
+        "sack",
+        "pen",
+        "bus"
+      ],
+      "answer": "sack"
+    },
+    {
+      "word": "white",
+      "options": [
+        "kite",
+        "hen",
+        "map"
+      ],
+      "answer": "kite"
+    },
+    {
+      "word": "green",
+      "options": [
+        "bean",
+        "pig",
+        "cap"
+      ],
+      "answer": "bean"
+    }
+  ]
+}

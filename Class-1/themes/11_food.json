@@ -1,0 +1,100 @@
+{
+  "id": "food",
+  "title": "Food",
+  "emoji": "🍞",
+  "color": "#F2C94C",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "bread",
+      "e": "🍞"
+    },
+    {
+      "w": "cheese",
+      "e": "🧀"
+    },
+    {
+      "w": "egg",
+      "e": "🥚"
+    },
+    {
+      "w": "rice",
+      "e": "🍚"
+    },
+    {
+      "w": "cake",
+      "e": "🍰"
+    },
+    {
+      "w": "biscuit",
+      "e": "🍪"
+    },
+    {
+      "w": "pizza",
+      "e": "🍕"
+    },
+    {
+      "w": "burger",
+      "e": "🍔"
+    },
+    {
+      "w": "milk",
+      "e": "🥛"
+    },
+    {
+      "w": "honey",
+      "e": "🍯"
+    },
+    {
+      "w": "candy",
+      "e": "🍬"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "cake",
+      "options": [
+        "lake",
+        "pig",
+        "cup"
+      ],
+      "answer": "lake"
+    },
+    {
+      "word": "egg",
+      "options": [
+        "leg",
+        "cat",
+        "bus"
+      ],
+      "answer": "leg"
+    },
+    {
+      "word": "rice",
+      "options": [
+        "mice",
+        "hen",
+        "sun"
+      ],
+      "answer": "mice"
+    },
+    {
+      "word": "bread",
+      "options": [
+        "head",
+        "pig",
+        "cup"
+      ],
+      "answer": "head"
+    },
+    {
+      "word": "milk",
+      "options": [
+        "silk",
+        "cat",
+        "bus"
+      ],
+      "answer": "silk"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "birds",
+  "title": "Birds and insects",
+  "emoji": "🐦",
+  "color": "#27AE60",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "bird",
+      "e": "🐦"
+    },
+    {
+      "w": "eagle",
+      "e": "🦅"
+    },
+    {
+      "w": "owl",
+      "e": "🦉"
+    },
+    {
+      "w": "duck",
+      "e": "🦆"
+    },
+    {
+      "w": "hen",
+      "e": "🐔"
+    },
+    {
+      "w": "penguin",
+      "e": "🐧"
+    },
+    {
+      "w": "bee",
+      "e": "🐝"
+    },
+    {
+      "w": "bug",
+      "e": "🐛"
+    },
+    {
+      "w": "spider",
+      "e": "🕷️"
+    },
+    {
+      "w": "snail",
+      "e": "🐌"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "bee",
+      "options": [
+        "tree",
+        "pig",
+        "cup"
+      ],
+      "answer": "tree"
+    },
+    {
+      "word": "bug",
+      "options": [
+        "rug",
+        "cat",
+        "bed"
+      ],
+      "answer": "rug"
+    },
+    {
+      "word": "hen",
+      "options": [
+        "pen",
+        "sun",
+        "bus"
+      ],
+      "answer": "pen"
+    },
+    {
+      "word": "duck",
+      "options": [
+        "truck",
+        "cat",
+        "bed"
+      ],
+      "answer": "truck"
+    },
+    {
+      "word": "snail",
+      "options": [
+        "tail",
+        "pig",
+        "cup"
+      ],
+      "answer": "tail"
+    }
+  ]
+}

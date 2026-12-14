@@ -1,0 +1,87 @@
+{
+  "id": "fruits",
+  "title": "Fruits",
+  "emoji": "🍎",
+  "color": "#FF6B6B",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "apple",
+      "e": "🍎"
+    },
+    {
+      "w": "banana",
+      "e": "🍌"
+    },
+    {
+      "w": "grapes",
+      "e": "🍇"
+    },
+    {
+      "w": "orange",
+      "e": "🍊"
+    },
+    {
+      "w": "melon",
+      "e": "🍉"
+    },
+    {
+      "w": "pear",
+      "e": "🍐"
+    },
+    {
+      "w": "peach",
+      "e": "🍑"
+    },
+    {
+      "w": "cherry",
+      "e": "🍒"
+    },
+    {
+      "w": "lemon",
+      "e": "🍋"
+    },
+    {
+      "w": "kiwi",
+      "e": "🥝"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "pear",
+      "options": [
+        "bear",
+        "cup",
+        "bus"
+      ],
+      "answer": "bear"
+    },
+    {
+      "word": "peach",
+      "options": [
+        "beach",
+        "pig",
+        "cap"
+      ],
+      "answer": "beach"
+    },
+    {
+      "word": "cherry",
+      "options": [
+        "berry",
+        "hat",
+        "sun"
+      ],
+      "answer": "berry"
+    },
+    {
+      "word": "grapes",
+      "options": [
+        "shapes",
+        "bed",
+        "pen"
+      ],
+      "answer": "shapes"
+    }
+  ]
+}

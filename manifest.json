@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "content_release": "1.0.0",
+  "published_at": "2026-12-14",
+  "minimum_app_version_code": 1,
+  "files": [
+    {
+      "path": "Class-1/reading/class1_set01.json",
+      "version": 1,
+      "sha256": "57757878c3a00f15165dabc63d9fe68507f4b620d247735aa66029788e866c26",
+      "size": 27503
+    },
+    {
+      "path": "Class-1/reading/skills.json",
+      "version": 1,
+      "sha256": "1f4fb34ad2bbc1280ff54b1c592ffee2cb57b6cd3704e872ab97712b0bd04f45",
+      "size": 1061
+    },
+    {
+      "path": "Class-1/themes/01_animals.json",
+      "version": 1,
+      "sha256": "7f13904298dc9ae65c725e0393fa940be9909ac348da3968005efc20a6bb3d72",
+      "size": 2401
+    },
+    {
+      "path": "Class-1/themes/02_alphabet.json",
+      "version": 1,
+      "sha256": "df5693629525084af62a4e4b79e06415076ea9f3b048301e5b6c1c2734d42e2a",
+      "size": 1535
+    },
+    {
+      "path": "Class-1/themes/03_colours.json",
+      "version": 1,
+      "sha256": "eeaccb8d1eb6c65294dd8e653cf2cb3bb8bfa05c3c711b61fdf52c0314070f41",
+      "size": 1280
+    },
+    {
+      "path": "Class-1/themes/04_numbers.json",
+      "version": 1,
+      "sha256": "438f14af92bbe07f78363438e395ff6dbae055f29cde671d0b3ef5085fbad871",
+      "size": 1834
+    },
+    {
+      "path": "Class-1/themes/05_fruits.json",
+      "version": 1,
+      "sha256": "fd452210298558dbfee9ab6b5daaf949898259c41a3da22ce025a0b165eacda7",
+      "size": 1315
+    },
+    {
+      "path": "Class-1/themes/06_vegetables.json",
+      "version": 1,
+      "sha256": "9f0d2a9a374a87ad6f878c56b79d1d788720cd5e4063b7d916804fae7a9a661b",
+      "size": 746
+    },
+    {
+      "path": "Class-1/themes/07_family.json",
+      "version": 1,
+      "sha256": "d36da4487260fde724c68ab5d36b0dc2175514d590240998a1392dd377bf9cdf",
+      "size": 1142
+    },
+    {
+      "path": "Class-1/themes/08_body.json",
+      "version": 1,
+      "sha256": "10c7244b429ba58ae0146a1baf6f7951157398e64b5e3913812887841593045c",
+      "size": 1267
+    },
+    {
+      "path": "Class-1/themes/09_school.json",
+      "version": 1,
+      "sha256": "1afd5dd4c75a2f1cb6dcdf8b9b7a8a93635caf13248a74a72448b551a8452683",
+      "size": 1394
+    },
+    {
+      "path": "Class-1/themes/10_home.json",
+      "version": 1,
+      "sha256": "2caa64c5166ff99acd0c5f42e4e28bd951c5ae9a7debf9cd4e6d285005997a87",
+      "size": 1607
+    },
+    {
+      "path": "Class-1/themes/11_food.json",
+      "version": 1,
+      "sha256": "2965efe15c6118cbb88275f723f5b4f3f6f9ee4765dc2d836de0ec9153e7affb",
+      "size": 1475
+    },
+    {
+      "path": "Class-1/themes/12_wild.json",
+      "version": 1,
+      "sha256": "f3b89b331cd5a1c1248a20540e4f4e1468344d2db352aff69f616a2ffc703cf1",
+      "size": 835
+    },
+    {
+      "path": "Class-1/themes/13_birds.json",
+      "version": 1,
+      "sha256": "cf6babc0b1d40e4b313985c965a381e2b2d400b4aa095e53c96f91b66f65f6c3",
+      "size": 1433
+    },
+    {
+      "path": "Class-1/themes/14_sea.json",
+      "version": 1,
+      "sha256": "4cab763b992ca34bccdd61f972725105f97cb49e3cbe21d7ca62d16f4936e7a5",
+      "size": 1435
+    },
+    {
+      "path": "Class-1/themes/15_transport.json",
+      "version": 1,
+      "sha256": "df0a577e862abfca31c6fc1e4fca4042630abbaf5c063c3dfac178555f73c167",
+      "size": 1565
+    },
+    {
+      "path": "Class-1/themes/16_nature.json",
+      "version": 1,
+      "sha256": "1d05690363d0ca21d75e2f21bd8854328f75611b3c93a4a9c64ad971b60674ec",
+      "size": 1756
+    },
+    {
+      "path": "Class-1/themes/17_shapes.json",
+      "version": 1,
+      "sha256": "ecdca75c521c88ac07b32a99202568a44b7e4fb48db76c74ea715881717fa38c",
+      "size": 575
+    },
+    {
+      "path": "Class-1/themes/18_clothes.json",
+      "version": 1,
+      "sha256": "c317b76c37d87c233c1f681fa7513e4c126c9b2aa12d3078a15f4a5637ddad1f",
+      "size": 1335
+    },
+    {
+      "path": "Class-1/themes/19_play.json",
+      "version": 1,
+      "sha256": "6bd230f95ff66943c5c916110aded7d83f774c48093e685c13624e59b0fe1289",
+      "size": 1430
+    },
+    {
+      "path": "Class-1/themes/20_places.json",
+      "version": 1,
+      "sha256": "01721b86fb10d93bae037cd887aae8f3f766bdb1849c12b4a95c09b1e6e0134f",
+      "size": 1310
+    }
+  ]
+}

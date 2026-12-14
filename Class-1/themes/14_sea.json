@@ -1,0 +1,96 @@
+{
+  "id": "sea",
+  "title": "Sea life",
+  "emoji": "🐳",
+  "color": "#2D9CDB",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "fish",
+      "e": "🐟"
+    },
+    {
+      "w": "crab",
+      "e": "🦀"
+    },
+    {
+      "w": "octopus",
+      "e": "🐙"
+    },
+    {
+      "w": "dolphin",
+      "e": "🐬"
+    },
+    {
+      "w": "whale",
+      "e": "🐳"
+    },
+    {
+      "w": "shark",
+      "e": "🦈"
+    },
+    {
+      "w": "turtle",
+      "e": "🐢"
+    },
+    {
+      "w": "shell",
+      "e": "🐚"
+    },
+    {
+      "w": "squid",
+      "e": "🦑"
+    },
+    {
+      "w": "shrimp",
+      "e": "🦐"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "whale",
+      "options": [
+        "tail",
+        "pig",
+        "cup"
+      ],
+      "answer": "tail"
+    },
+    {
+      "word": "shark",
+      "options": [
+        "park",
+        "cat",
+        "bed"
+      ],
+      "answer": "park"
+    },
+    {
+      "word": "shell",
+      "options": [
+        "bell",
+        "pig",
+        "sun"
+      ],
+      "answer": "bell"
+    },
+    {
+      "word": "fish",
+      "options": [
+        "dish",
+        "cat",
+        "bus"
+      ],
+      "answer": "dish"
+    },
+    {
+      "word": "crab",
+      "options": [
+        "cab",
+        "pig",
+        "cup"
+      ],
+      "answer": "cab"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "shapes",
+  "title": "Shapes",
+  "emoji": "🔶",
+  "color": "#BB6BD9",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "circle",
+      "e": "⭕"
+    },
+    {
+      "w": "square",
+      "e": "⬜"
+    },
+    {
+      "w": "triangle",
+      "e": "🔺"
+    },
+    {
+      "w": "heart",
+      "e": "❤️"
+    },
+    {
+      "w": "star",
+      "e": "⭐"
+    },
+    {
+      "w": "diamond",
+      "e": "🔶"
+    }
+  ],
+  "rhymes": []
+}

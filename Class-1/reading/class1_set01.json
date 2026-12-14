@@ -1,0 +1,1248 @@
+{
+  "set": "class1_set01",
+  "class": 1,
+  "lang": "en",
+  "note": "DRAFT. Original text written for this app. Not copied from any textbook. A teacher must review every passage before release.",
+  "passages": [
+    {
+      "id": "c1-001",
+      "title": "Anu's Red Ball",
+      "genre": "story",
+      "topic": "play",
+      "sentences": [
+        "Anu has a red ball.",
+        "She plays in the park.",
+        "The ball rolls to a tree.",
+        "A dog sees the ball.",
+        "The dog gives it to Anu.",
+        "Anu says, \"Thank you!\""
+      ],
+      "scene": {
+        "actors": {
+          "anu": "👧",
+          "ball": "⚽",
+          "tree": "🌳",
+          "dog": "🐶"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "anu",
+            "at": "left"
+          },
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "ball",
+            "at": "left"
+          },
+          {
+            "s": 2,
+            "do": "move",
+            "actor": "ball",
+            "at": "right"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "tree",
+            "at": "right"
+          },
+          {
+            "s": 3,
+            "do": "show",
+            "actor": "dog",
+            "at": "center"
+          },
+          {
+            "s": 4,
+            "do": "move",
+            "actor": "ball",
+            "at": "left"
+          },
+          {
+            "s": 4,
+            "do": "hop",
+            "actor": "dog"
+          },
+          {
+            "s": 5,
+            "do": "say",
+            "actor": "anu",
+            "text": "Thank you!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What does Anu have?",
+          "options": [
+            "a red ball",
+            "a blue kite",
+            "a big book"
+          ],
+          "answer": "a red ball",
+          "evidence": [
+            0
+          ],
+          "key": "red ball"
+        },
+        {
+          "type": "mcq",
+          "skill": "where",
+          "q": "Where does Anu play?",
+          "options": [
+            "in the park",
+            "at the shop",
+            "in a big bus"
+          ],
+          "answer": "in the park",
+          "evidence": [
+            1
+          ],
+          "key": "park"
+        },
+        {
+          "type": "mcq",
+          "skill": "who",
+          "q": "Who sees the ball?",
+          "options": [
+            "a cat",
+            "a dog",
+            "a hen"
+          ],
+          "answer": "a dog",
+          "evidence": [
+            3
+          ],
+          "key": "dog"
+        },
+        {
+          "type": "order",
+          "skill": "sequence",
+          "q": "Put these in the right order.",
+          "evidence": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-002",
+      "title": "The Hen and the Eggs",
+      "genre": "story",
+      "topic": "animals",
+      "sentences": [
+        "The hen has three eggs.",
+        "She sits on the eggs.",
+        "One egg goes crack!",
+        "A little chick comes out.",
+        "The chick says, \"Peep, peep!\"",
+        "The hen is happy."
+      ],
+      "scene": {
+        "actors": {
+          "hen": "🐔",
+          "eggs": "🥚🥚🥚",
+          "chick": "🐥"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "hen",
+            "at": "left"
+          },
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "eggs",
+            "at": "center"
+          },
+          {
+            "s": 1,
+            "do": "move",
+            "actor": "hen",
+            "at": "center"
+          },
+          {
+            "s": 2,
+            "do": "hop",
+            "actor": "eggs"
+          },
+          {
+            "s": 3,
+            "do": "show",
+            "actor": "chick",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "say",
+            "actor": "chick",
+            "text": "Peep, peep!"
+          },
+          {
+            "s": 5,
+            "do": "hop",
+            "actor": "hen"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "detail",
+          "q": "How many eggs does the hen have?",
+          "options": [
+            "three",
+            "four",
+            "seven"
+          ],
+          "answer": "three",
+          "evidence": [
+            0
+          ],
+          "key": "three"
+        },
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What comes out of the egg?",
+          "options": [
+            "a chick",
+            "a puppy",
+            "a kitten"
+          ],
+          "answer": "a chick",
+          "evidence": [
+            3
+          ],
+          "key": "chick"
+        },
+        {
+          "type": "mcq",
+          "skill": "how",
+          "q": "How does the hen feel at the end?",
+          "options": [
+            "happy",
+            "sad",
+            "sleepy"
+          ],
+          "answer": "happy",
+          "evidence": [
+            5
+          ],
+          "key": "happy"
+        },
+        {
+          "type": "order",
+          "skill": "sequence",
+          "q": "Put these in the right order.",
+          "evidence": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-003",
+      "title": "Ravi and the Rain",
+      "genre": "story",
+      "topic": "weather",
+      "sentences": [
+        "It is a rainy day.",
+        "Ravi has a big umbrella.",
+        "He jumps in a puddle.",
+        "Splash! His shoes are wet.",
+        "Mummy says, \"Come in, Ravi.\"",
+        "Ravi has hot milk."
+      ],
+      "scene": {
+        "actors": {
+          "rain": "🌧️",
+          "ravi": "👦",
+          "umbrella": "☂️",
+          "mummy": "👩",
+          "milk": "🥛"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "rain",
+            "at": "center"
+          },
+          {
+            "s": 1,
+            "do": "show",
+            "actor": "ravi",
+            "at": "left"
+          },
+          {
+            "s": 1,
+            "do": "show",
+            "actor": "umbrella",
+            "at": "left"
+          },
+          {
+            "s": 2,
+            "do": "hop",
+            "actor": "ravi"
+          },
+          {
+            "s": 3,
+            "do": "say",
+            "actor": "ravi",
+            "text": "Splash!"
+          },
+          {
+            "s": 4,
+            "do": "show",
+            "actor": "mummy",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "say",
+            "actor": "mummy",
+            "text": "Come in, Ravi."
+          },
+          {
+            "s": 5,
+            "do": "show",
+            "actor": "milk",
+            "at": "center"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What kind of day is it?",
+          "options": [
+            "a rainy day",
+            "a sunny day",
+            "a windy day"
+          ],
+          "answer": "a rainy day",
+          "evidence": [
+            0
+          ],
+          "key": "rainy"
+        },
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What does Ravi have?",
+          "options": [
+            "a big umbrella",
+            "a little red ball",
+            "a small blue bag"
+          ],
+          "answer": "a big umbrella",
+          "evidence": [
+            1
+          ],
+          "key": "umbrella"
+        },
+        {
+          "type": "mcq",
+          "skill": "why",
+          "q": "Why are Ravi's shoes wet?",
+          "options": [
+            "He jumps in a puddle.",
+            "He sits on a big red bus.",
+            "He plays in the hot sun."
+          ],
+          "answer": "He jumps in a puddle.",
+          "evidence": [
+            2,
+            3
+          ],
+          "key": "puddle",
+          "why": "Ravi jumps in a puddle, and then his shoes are wet."
+        },
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What does Ravi have at the end?",
+          "options": [
+            "hot milk",
+            "a big cake",
+            "cold juice"
+          ],
+          "answer": "hot milk",
+          "evidence": [
+            5
+          ],
+          "key": "hot milk"
+        }
+      ]
+    },
+    {
+      "id": "c1-004",
+      "title": "Meena at the Market",
+      "genre": "story",
+      "topic": "daily life",
+      "sentences": [
+        "Meena goes to the market.",
+        "She sees red apples.",
+        "She sees yellow bananas.",
+        "Meena buys six bananas.",
+        "She puts them in a bag.",
+        "Then she goes home."
+      ],
+      "scene": {
+        "actors": {
+          "meena": "👧",
+          "apples": "🍎🍎",
+          "bananas": "🍌🍌",
+          "bag": "👜",
+          "home": "🏠"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "meena",
+            "at": "left"
+          },
+          {
+            "s": 1,
+            "do": "show",
+            "actor": "apples",
+            "at": "center"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "bananas",
+            "at": "right"
+          },
+          {
+            "s": 3,
+            "do": "move",
+            "actor": "meena",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "show",
+            "actor": "bag",
+            "at": "right"
+          },
+          {
+            "s": 5,
+            "do": "hide",
+            "actor": "apples"
+          },
+          {
+            "s": 5,
+            "do": "move",
+            "actor": "meena",
+            "at": "left"
+          },
+          {
+            "s": 5,
+            "do": "show",
+            "actor": "home",
+            "at": "left"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "where",
+          "q": "Where does Meena go?",
+          "options": [
+            "to the market",
+            "to the park",
+            "to the big zoo"
+          ],
+          "answer": "to the market",
+          "evidence": [
+            0
+          ],
+          "key": "market"
+        },
+        {
+          "type": "mcq",
+          "skill": "detail",
+          "q": "What colour are the apples?",
+          "options": [
+            "red",
+            "yellow",
+            "green"
+          ],
+          "answer": "red",
+          "evidence": [
+            1
+          ],
+          "key": "red"
+        },
+        {
+          "type": "mcq",
+          "skill": "detail",
+          "q": "How many bananas does Meena buy?",
+          "options": [
+            "six",
+            "two",
+            "ten"
+          ],
+          "answer": "six",
+          "evidence": [
+            3
+          ],
+          "key": "six"
+        },
+        {
+          "type": "order",
+          "skill": "sequence",
+          "q": "Put these in the right order.",
+          "evidence": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-005",
+      "title": "Dev's Toy Plane",
+      "genre": "story",
+      "topic": "play",
+      "sentences": [
+        "Dev has a toy plane.",
+        "The plane is blue and white.",
+        "Dev throws it up.",
+        "The plane goes up, up, up!",
+        "It flies high in the sky.",
+        "Dev claps and smiles."
+      ],
+      "scene": {
+        "actors": {
+          "dev": "👦",
+          "plane": "✈️"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "dev",
+            "at": "left"
+          },
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "plane",
+            "at": "left"
+          },
+          {
+            "s": 2,
+            "do": "hop",
+            "actor": "dev"
+          },
+          {
+            "s": 3,
+            "do": "move",
+            "actor": "plane",
+            "at": "center"
+          },
+          {
+            "s": 4,
+            "do": "move",
+            "actor": "plane",
+            "at": "right"
+          },
+          {
+            "s": 5,
+            "do": "say",
+            "actor": "dev",
+            "text": "Yay!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What does Dev have?",
+          "options": [
+            "a toy plane",
+            "a toy train",
+            "a toy rocket"
+          ],
+          "answer": "a toy plane",
+          "evidence": [
+            0
+          ],
+          "key": "toy plane"
+        },
+        {
+          "type": "mcq",
+          "skill": "detail",
+          "q": "What colour is the plane?",
+          "options": [
+            "blue and white",
+            "red and black",
+            "green and pink"
+          ],
+          "answer": "blue and white",
+          "evidence": [
+            1
+          ],
+          "key": "blue and white"
+        },
+        {
+          "type": "mcq",
+          "skill": "how",
+          "q": "How does the plane go up?",
+          "options": [
+            "Dev throws it up.",
+            "Dev puts it in a bag.",
+            "Dev sits on it and waits."
+          ],
+          "answer": "Dev throws it up.",
+          "evidence": [
+            2
+          ],
+          "key": "throws it up"
+        },
+        {
+          "type": "tf",
+          "skill": "detail",
+          "q": "The plane flies low.",
+          "answer": "False",
+          "evidence": [
+            4
+          ],
+          "key": "high"
+        }
+      ]
+    },
+    {
+      "id": "c1-006",
+      "title": "Tara's Pet Fish",
+      "genre": "story",
+      "topic": "pets",
+      "sentences": [
+        "Tara has a pet fish.",
+        "The fish is orange.",
+        "Tara puts it in a tank.",
+        "Every day, she gives it food.",
+        "The fish swims and swims.",
+        "Tara loves her fish."
+      ],
+      "scene": {
+        "actors": {
+          "tara": "👧",
+          "fish": "🐠",
+          "water": "💧"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "tara",
+            "at": "left"
+          },
+          {
+            "s": 1,
+            "do": "show",
+            "actor": "fish",
+            "at": "center"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "water",
+            "at": "center"
+          },
+          {
+            "s": 3,
+            "do": "hop",
+            "actor": "tara"
+          },
+          {
+            "s": 4,
+            "do": "move",
+            "actor": "fish",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "move",
+            "actor": "fish",
+            "at": "center"
+          },
+          {
+            "s": 5,
+            "do": "say",
+            "actor": "tara",
+            "text": "I love you!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What pet does Tara have?",
+          "options": [
+            "a fish",
+            "a bird",
+            "a rabbit"
+          ],
+          "answer": "a fish",
+          "evidence": [
+            0
+          ],
+          "key": "fish"
+        },
+        {
+          "type": "mcq",
+          "skill": "detail",
+          "q": "What colour is the fish?",
+          "options": [
+            "orange",
+            "yellow",
+            "purple"
+          ],
+          "answer": "orange",
+          "evidence": [
+            1
+          ],
+          "key": "orange"
+        },
+        {
+          "type": "mcq",
+          "skill": "where",
+          "q": "Where does the fish live?",
+          "options": [
+            "in a tank",
+            "in a big box",
+            "in a small bag"
+          ],
+          "answer": "in a tank",
+          "evidence": [
+            2
+          ],
+          "key": "tank"
+        },
+        {
+          "type": "tf",
+          "skill": "detail",
+          "q": "Tara gives the fish food every day.",
+          "answer": "True",
+          "evidence": [
+            3
+          ],
+          "key": "Every day"
+        }
+      ]
+    },
+    {
+      "id": "c1-007",
+      "title": "Day and Night",
+      "genre": "fact",
+      "topic": "nature",
+      "sentences": [
+        "The sun is up in the day.",
+        "It is big and hot.",
+        "The moon is up at night.",
+        "The moon looks white.",
+        "Stars shine at night too.",
+        "We sleep when it is dark."
+      ],
+      "scene": {
+        "actors": {
+          "sun": "☀️",
+          "moon": "🌙",
+          "stars": "⭐⭐",
+          "kid": "😴"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "sun",
+            "at": "center"
+          },
+          {
+            "s": 1,
+            "do": "hop",
+            "actor": "sun"
+          },
+          {
+            "s": 2,
+            "do": "hide",
+            "actor": "sun"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "moon",
+            "at": "center"
+          },
+          {
+            "s": 3,
+            "do": "hop",
+            "actor": "moon"
+          },
+          {
+            "s": 4,
+            "do": "show",
+            "actor": "stars",
+            "at": "right"
+          },
+          {
+            "s": 5,
+            "do": "show",
+            "actor": "kid",
+            "at": "left"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "when",
+          "q": "When is the sun up?",
+          "options": [
+            "in the day",
+            "at night",
+            "in the dark"
+          ],
+          "answer": "in the day",
+          "evidence": [
+            0
+          ],
+          "key": "day"
+        },
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What is up at night?",
+          "options": [
+            "the moon",
+            "the sun",
+            "a big kite"
+          ],
+          "answer": "the moon",
+          "evidence": [
+            2
+          ],
+          "key": "moon"
+        },
+        {
+          "type": "tf",
+          "skill": "detail",
+          "q": "The sun is cold.",
+          "answer": "False",
+          "evidence": [
+            1
+          ],
+          "key": "hot"
+        },
+        {
+          "type": "mcq",
+          "skill": "when",
+          "q": "When do we sleep?",
+          "options": [
+            "when it is dark",
+            "when the sun is up",
+            "when we run and play"
+          ],
+          "answer": "when it is dark",
+          "evidence": [
+            5
+          ],
+          "key": "dark"
+        }
+      ]
+    },
+    {
+      "id": "c1-008",
+      "title": "Zoya and the Frog",
+      "genre": "story",
+      "topic": "animals",
+      "sentences": [
+        "Zoya sees a frog.",
+        "The frog is green.",
+        "It sits on a leaf.",
+        "Hop! The frog jumps in the pond.",
+        "Zoya waves bye."
+      ],
+      "scene": {
+        "actors": {
+          "zoya": "👧",
+          "frog": "🐸",
+          "leaf": "🍃",
+          "pond": "💧"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "zoya",
+            "at": "left"
+          },
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "frog",
+            "at": "center"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "leaf",
+            "at": "center"
+          },
+          {
+            "s": 3,
+            "do": "hop",
+            "actor": "frog"
+          },
+          {
+            "s": 3,
+            "do": "show",
+            "actor": "pond",
+            "at": "right"
+          },
+          {
+            "s": 3,
+            "do": "move",
+            "actor": "frog",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "say",
+            "actor": "zoya",
+            "text": "Bye!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "where",
+          "q": "Where does the frog sit?",
+          "options": [
+            "on a leaf",
+            "on a bed",
+            "on a big hat"
+          ],
+          "answer": "on a leaf",
+          "evidence": [
+            2
+          ],
+          "key": "leaf"
+        },
+        {
+          "type": "mcq",
+          "skill": "where",
+          "q": "Where does the frog jump?",
+          "options": [
+            "in the pond",
+            "in a bag",
+            "in a big car"
+          ],
+          "answer": "in the pond",
+          "evidence": [
+            3
+          ],
+          "key": "pond"
+        },
+        {
+          "type": "tf",
+          "skill": "detail",
+          "q": "The frog is red.",
+          "answer": "False",
+          "evidence": [
+            1
+          ],
+          "key": "green"
+        },
+        {
+          "type": "order",
+          "skill": "sequence",
+          "q": "Put these in the right order.",
+          "evidence": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-009",
+      "title": "Isha's Birthday",
+      "genre": "story",
+      "topic": "family",
+      "sentences": [
+        "Today is Isha's birthday.",
+        "She is six years old.",
+        "Mummy makes a big cake.",
+        "Friends come to the party.",
+        "They sing and clap.",
+        "Isha blows out the candles.",
+        "Everyone eats cake."
+      ],
+      "scene": {
+        "actors": {
+          "isha": "👧",
+          "mummy": "👩",
+          "cake": "🎂",
+          "friends": "👦👧"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "isha",
+            "at": "center"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "mummy",
+            "at": "left"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "cake",
+            "at": "right"
+          },
+          {
+            "s": 3,
+            "do": "show",
+            "actor": "friends",
+            "at": "left"
+          },
+          {
+            "s": 4,
+            "do": "hop",
+            "actor": "friends"
+          },
+          {
+            "s": 5,
+            "do": "say",
+            "actor": "isha",
+            "text": "Whoo!"
+          },
+          {
+            "s": 6,
+            "do": "hop",
+            "actor": "cake"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "detail",
+          "q": "How old is Isha?",
+          "options": [
+            "six",
+            "five",
+            "seven"
+          ],
+          "answer": "six",
+          "evidence": [
+            1
+          ],
+          "key": "six"
+        },
+        {
+          "type": "mcq",
+          "skill": "who",
+          "q": "Who makes the cake?",
+          "options": [
+            "Mummy",
+            "Isha",
+            "a friend"
+          ],
+          "answer": "Mummy",
+          "evidence": [
+            2
+          ],
+          "key": "Mummy"
+        },
+        {
+          "type": "mcq",
+          "skill": "why",
+          "q": "Why is there a party?",
+          "options": [
+            "It is Isha's birthday.",
+            "Mummy has a new red bag.",
+            "The sun is up in the sky."
+          ],
+          "answer": "It is Isha's birthday.",
+          "evidence": [
+            0
+          ],
+          "key": "birthday",
+          "why": "The story says today is Isha's birthday."
+        },
+        {
+          "type": "order",
+          "skill": "sequence",
+          "q": "Put these in the right order.",
+          "evidence": [
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-010",
+      "title": "Neel and Grandpa",
+      "genre": "story",
+      "topic": "family",
+      "sentences": [
+        "Neel and Grandpa go to the garden.",
+        "They dig a small hole.",
+        "Neel puts a seed in the hole.",
+        "Grandpa puts water on it.",
+        "Soon a green plant will grow."
+      ],
+      "scene": {
+        "actors": {
+          "neel": "👦",
+          "grandpa": "👴",
+          "seed": "🌰",
+          "water": "💧",
+          "plant": "🌱"
+        },
+        "steps": [
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "neel",
+            "at": "left"
+          },
+          {
+            "s": 0,
+            "do": "show",
+            "actor": "grandpa",
+            "at": "center"
+          },
+          {
+            "s": 1,
+            "do": "hop",
+            "actor": "grandpa"
+          },
+          {
+            "s": 2,
+            "do": "show",
+            "actor": "seed",
+            "at": "right"
+          },
+          {
+            "s": 3,
+            "do": "show",
+            "actor": "water",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "hide",
+            "actor": "seed"
+          },
+          {
+            "s": 4,
+            "do": "hide",
+            "actor": "water"
+          },
+          {
+            "s": 4,
+            "do": "show",
+            "actor": "plant",
+            "at": "right"
+          },
+          {
+            "s": 4,
+            "do": "hop",
+            "actor": "neel"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "type": "mcq",
+          "skill": "where",
+          "q": "Where do Neel and Grandpa go?",
+          "options": [
+            "to the garden",
+            "to the market",
+            "to school"
+          ],
+          "answer": "to the garden",
+          "evidence": [
+            0
+          ],
+          "key": "garden"
+        },
+        {
+          "type": "mcq",
+          "skill": "what",
+          "q": "What does Neel put in the hole?",
+          "options": [
+            "a seed",
+            "a stone",
+            "a toy"
+          ],
+          "answer": "a seed",
+          "evidence": [
+            2
+          ],
+          "key": "seed"
+        },
+        {
+          "type": "mcq",
+          "skill": "why",
+          "q": "Why does Grandpa put water on the seed?",
+          "options": [
+            "To help the seed grow",
+            "To wash the seed with soap",
+            "To make the seed very hot"
+          ],
+          "answer": "To help the seed grow",
+          "evidence": [
+            3,
+            4
+          ],
+          "key": "water",
+          "why": "A seed needs water to grow. The story says a green plant will grow soon."
+        },
+        {
+          "type": "order",
+          "skill": "sequence",
+          "q": "Put these in the right order.",
+          "evidence": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

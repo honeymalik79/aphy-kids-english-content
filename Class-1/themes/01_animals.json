@@ -1,0 +1,169 @@
+{
+  "id": "animals",
+  "title": "Animals",
+  "emoji": "🐶",
+  "color": "#FF8A5B",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "cat",
+      "e": "🐱"
+    },
+    {
+      "w": "dog",
+      "e": "🐶"
+    },
+    {
+      "w": "hen",
+      "e": "🐔"
+    },
+    {
+      "w": "cow",
+      "e": "🐮"
+    },
+    {
+      "w": "pig",
+      "e": "🐷"
+    },
+    {
+      "w": "fox",
+      "e": "🦊"
+    },
+    {
+      "w": "bat",
+      "e": "🦇"
+    },
+    {
+      "w": "ant",
+      "e": "🐜"
+    },
+    {
+      "w": "bee",
+      "e": "🐝"
+    },
+    {
+      "w": "rat",
+      "e": "🐀"
+    },
+    {
+      "w": "owl",
+      "e": "🦉"
+    },
+    {
+      "w": "fish",
+      "e": "🐟"
+    },
+    {
+      "w": "duck",
+      "e": "🦆"
+    },
+    {
+      "w": "frog",
+      "e": "🐸"
+    },
+    {
+      "w": "lion",
+      "e": "🦁"
+    },
+    {
+      "w": "goat",
+      "e": "🐐"
+    },
+    {
+      "w": "crab",
+      "e": "🦀"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "cat",
+      "options": [
+        "hat",
+        "dog",
+        "sun"
+      ],
+      "answer": "hat"
+    },
+    {
+      "word": "dog",
+      "options": [
+        "log",
+        "cat",
+        "pen"
+      ],
+      "answer": "log"
+    },
+    {
+      "word": "hen",
+      "options": [
+        "ten",
+        "cow",
+        "cup"
+      ],
+      "answer": "ten"
+    },
+    {
+      "word": "pig",
+      "options": [
+        "wig",
+        "fox",
+        "bus"
+      ],
+      "answer": "wig"
+    },
+    {
+      "word": "fox",
+      "options": [
+        "box",
+        "owl",
+        "bed"
+      ],
+      "answer": "box"
+    },
+    {
+      "word": "bee",
+      "options": [
+        "tree",
+        "pig",
+        "car"
+      ],
+      "answer": "tree"
+    },
+    {
+      "word": "duck",
+      "options": [
+        "truck",
+        "frog",
+        "kite"
+      ],
+      "answer": "truck"
+    },
+    {
+      "word": "cow",
+      "options": [
+        "now",
+        "hen",
+        "map"
+      ],
+      "answer": "now"
+    },
+    {
+      "word": "goat",
+      "options": [
+        "boat",
+        "lion",
+        "egg"
+      ],
+      "answer": "boat"
+    },
+    {
+      "word": "crab",
+      "options": [
+        "cab",
+        "bat",
+        "jug"
+      ],
+      "answer": "cab"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "alphabet",
+  "title": "A to Z words",
+  "emoji": "🔠",
+  "color": "#7C5CFF",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "apple",
+      "e": "🍎"
+    },
+    {
+      "w": "ball",
+      "e": "⚽"
+    },
+    {
+      "w": "cat",
+      "e": "🐱"
+    },
+    {
+      "w": "dog",
+      "e": "🐶"
+    },
+    {
+      "w": "egg",
+      "e": "🥚"
+    },
+    {
+      "w": "fish",
+      "e": "🐟"
+    },
+    {
+      "w": "grapes",
+      "e": "🍇"
+    },
+    {
+      "w": "hat",
+      "e": "🎩"
+    },
+    {
+      "w": "island",
+      "e": "🏝️"
+    },
+    {
+      "w": "jeep",
+      "e": "🚙"
+    },
+    {
+      "w": "key",
+      "e": "🔑"
+    },
+    {
+      "w": "lion",
+      "e": "🦁"
+    },
+    {
+      "w": "moon",
+      "e": "🌙"
+    },
+    {
+      "w": "nose",
+      "e": "👃"
+    },
+    {
+      "w": "owl",
+      "e": "🦉"
+    },
+    {
+      "w": "pig",
+      "e": "🐷"
+    },
+    {
+      "w": "queen",
+      "e": "👸"
+    },
+    {
+      "w": "rabbit",
+      "e": "🐰"
+    },
+    {
+      "w": "sun",
+      "e": "☀️"
+    },
+    {
+      "w": "tiger",
+      "e": "🐯"
+    },
+    {
+      "w": "umbrella",
+      "e": "☂️"
+    },
+    {
+      "w": "van",
+      "e": "🚐"
+    },
+    {
+      "w": "watch",
+      "e": "⌚"
+    },
+    {
+      "w": "yellow",
+      "e": "💛"
+    },
+    {
+      "w": "zebra",
+      "e": "🦓"
+    }
+  ],
+  "rhymes": []
+}
