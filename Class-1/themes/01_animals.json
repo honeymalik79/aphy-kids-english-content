@@ -73,7 +73,10 @@
       "w": "crab",
       "e": "🦀"
     },
-    {"w": "elephant", "e": "🐘"}
+    {
+      "w": "elephant", 
+      "e": "🐘"
+    }
     
   ],
   "rhymes": [
