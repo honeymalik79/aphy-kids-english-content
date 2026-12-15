@@ -1,0 +1,173 @@
+{
+  "id": "cars",
+  "title": "Cars and Vehicles",
+  "emoji": "🚗",
+  "color": "#4D96FF",
+  "note": "SAMPLE content written for this app. Original content for beginner learners. A teacher must review every word and rhyme before release.",
+  "words": [
+    {
+      "w": "car",
+      "e": "🚗"
+    },
+    {
+      "w": "van",
+      "e": "🚐"
+    },
+    {
+      "w": "bus",
+      "e": "🚌"
+    },
+    {
+      "w": "jeep",
+      "e": "🚙"
+    },
+    {
+      "w": "taxi",
+      "e": "🚕"
+    },
+    {
+      "w": "truck",
+      "e": "🚚"
+    },
+    {
+      "w": "bike",
+      "e": "🏍️"
+    },
+    {
+      "w": "train",
+      "e": "🚆"
+    },
+    {
+      "w": "boat",
+      "e": "🚤"
+    },
+    {
+      "w": "ship",
+      "e": "🚢"
+    },
+    {
+      "w": "plane",
+      "e": "✈️"
+    },
+    {
+      "w": "scooter",
+      "e": "🛵"
+    },
+    {
+      "w": "cycle",
+      "e": "🚲"
+    },
+    {
+      "w": "tractor",
+      "e": "🚜"
+    },
+    {
+      "w": "auto",
+      "e": "🛺"
+    },
+    {
+      "w": "ambulance",
+      "e": "🚑"
+    },
+    {
+      "w": "firetruck",
+      "e": "🚒"
+    },
+    {
+      "w": "helicopter",
+      "e": "🚁"
+    }
+  ],
+  "rhymes": [
+    {
+      "word": "car",
+      "options": [
+        "star",
+        "bus",
+        "pen"
+      ],
+      "answer": "star"
+    },
+    {
+      "word": "van",
+      "options": [
+        "fan",
+        "dog",
+        "cup"
+      ],
+      "answer": "fan"
+    },
+    {
+      "word": "bus",
+      "options": [
+        "plus",
+        "cat",
+        "sun"
+      ],
+      "answer": "plus"
+    },
+    {
+      "word": "jeep",
+      "options": [
+        "sheep",
+        "box",
+        "hen"
+      ],
+      "answer": "sheep"
+    },
+    {
+      "word": "truck",
+      "options": [
+        "duck",
+        "fish",
+        "bed"
+      ],
+      "answer": "duck"
+    },
+    {
+      "word": "bike",
+      "options": [
+        "hike",
+        "cow",
+        "map"
+      ],
+      "answer": "hike"
+    },
+    {
+      "word": "train",
+      "options": [
+        "rain",
+        "fox",
+        "hat"
+      ],
+      "answer": "rain"
+    },
+    {
+      "word": "boat",
+      "options": [
+        "goat",
+        "pig",
+        "pen"
+      ],
+      "answer": "goat"
+    },
+    {
+      "word": "ship",
+      "options": [
+        "tip",
+        "car",
+        "sun"
+      ],
+      "answer": "tip"
+    },
+    {
+      "word": "plane",
+      "options": [
+        "crane",
+        "dog",
+        "cup"
+      ],
+      "answer": "crane"
+    }
+  ]
+}
