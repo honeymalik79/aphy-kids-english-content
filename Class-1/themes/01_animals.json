@@ -1,1491 +1,932 @@
 {
   "id": "animals",
-  "grade": "Class-1",
-  "department": "Vocabulary",
-  "topic": "Animals",
   "title": "Animals",
-  "difficulty": "Beginner",
-  "description": "Learn the names and simple facts about animals using cartoon 3D models.",
-  "content_version": 2,
-  "lessons": [
+  "emoji": "🐶",
+  "color": "#FF8A5B",
+  "note": "Original beginner animal vocabulary. Existing Class 1 theme structure is preserved: words is an array containing w and e fields, and rhymes is an array. 3D model paths are references. Upload the corresponding GLB files and use an app build that supports questions and model_3d to display the 3D models.",
+  "words": [
     {
-      "id": "animal_dog",
-      "title": "Dog",
-      "content": [
-        {
-          "type": "word",
-          "word": "Dog",
-          "meaning": "कुत्ता",
-          "image": "images/animals/dog.webp",
-          "pronunciation": "dog",
-          "example": "A dog is a pet animal. It can bark.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/dog.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/dog.webp"
-          },
-          "sound_text": "A dog says woof."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_dog_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/dog.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/dog.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Dog"
-            },
-            {
-              "id": "b",
-              "text": "Cat"
-            },
-            {
-              "id": "c",
-              "text": "Cow"
-            },
-            {
-              "id": "d",
-              "text": "Lion"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a dog.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_dog_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/dog.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/dog.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Dog"
-            },
-            {
-              "id": "b",
-              "text": "Tiger"
-            },
-            {
-              "id": "c",
-              "text": "Horse"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Dog.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "cat",
+      "e": "🐱",
+      "meaning_hi": "बिल्ली",
+      "example": "A cat is a pet animal. It says meow.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/cat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐱"
+      }
     },
     {
-      "id": "animal_cat",
-      "title": "Cat",
-      "content": [
-        {
-          "type": "word",
-          "word": "Cat",
-          "meaning": "बिल्ली",
-          "image": "images/animals/cat.webp",
-          "pronunciation": "cat",
-          "example": "A cat is a small pet animal. It says meow.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/cat.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/cat.webp"
-          },
-          "sound_text": "A cat says meow."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_cat_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/cat.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/cat.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Cat"
-            },
-            {
-              "id": "b",
-              "text": "Cow"
-            },
-            {
-              "id": "c",
-              "text": "Lion"
-            },
-            {
-              "id": "d",
-              "text": "Tiger"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a cat.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_cat_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/cat.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/cat.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Cat"
-            },
-            {
-              "id": "b",
-              "text": "Elephant"
-            },
-            {
-              "id": "c",
-              "text": "Rabbit"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Cat.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "dog",
+      "e": "🐶",
+      "meaning_hi": "कुत्ता",
+      "example": "A dog is a pet animal. It can bark.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/dog.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐶"
+      }
     },
     {
-      "id": "animal_cow",
-      "title": "Cow",
-      "content": [
-        {
-          "type": "word",
-          "word": "Cow",
-          "meaning": "गाय",
-          "image": "images/animals/cow.webp",
-          "pronunciation": "cow",
-          "example": "A cow gives us milk.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/cow.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/cow.webp"
-          },
-          "sound_text": "A cow says moo."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_cow_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/cow.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/cow.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Cow"
-            },
-            {
-              "id": "b",
-              "text": "Lion"
-            },
-            {
-              "id": "c",
-              "text": "Tiger"
-            },
-            {
-              "id": "d",
-              "text": "Elephant"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a cow.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_cow_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/cow.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/cow.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Cow"
-            },
-            {
-              "id": "b",
-              "text": "Horse"
-            },
-            {
-              "id": "c",
-              "text": "Monkey"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Cow.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "hen",
+      "e": "🐔",
+      "meaning_hi": "मुर्गी",
+      "example": "A hen lays eggs.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/hen.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐔"
+      }
     },
     {
-      "id": "animal_lion",
-      "title": "Lion",
-      "content": [
-        {
-          "type": "word",
-          "word": "Lion",
-          "meaning": "शेर",
-          "image": "images/animals/lion.webp",
-          "pronunciation": "lion",
-          "example": "A lion is a wild animal. It is called the king of the jungle.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/lion.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/lion.webp"
-          },
-          "sound_text": "A lion roars."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_lion_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/lion.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/lion.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Lion"
-            },
-            {
-              "id": "b",
-              "text": "Tiger"
-            },
-            {
-              "id": "c",
-              "text": "Elephant"
-            },
-            {
-              "id": "d",
-              "text": "Horse"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a lion.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_lion_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/lion.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/lion.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Lion"
-            },
-            {
-              "id": "b",
-              "text": "Rabbit"
-            },
-            {
-              "id": "c",
-              "text": "Bear"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Lion.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "cow",
+      "e": "🐮",
+      "meaning_hi": "गाय",
+      "example": "A cow gives us milk.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/cow.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐮"
+      }
     },
     {
-      "id": "animal_tiger",
-      "title": "Tiger",
-      "content": [
-        {
-          "type": "word",
-          "word": "Tiger",
-          "meaning": "बाघ",
-          "image": "images/animals/tiger.webp",
-          "pronunciation": "tiger",
-          "example": "A tiger is a wild animal with stripes.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/tiger.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/tiger.webp"
-          },
-          "sound_text": "A tiger growls."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_tiger_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/tiger.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/tiger.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Tiger"
-            },
-            {
-              "id": "b",
-              "text": "Elephant"
-            },
-            {
-              "id": "c",
-              "text": "Horse"
-            },
-            {
-              "id": "d",
-              "text": "Rabbit"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a tiger.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_tiger_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/tiger.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/tiger.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Tiger"
-            },
-            {
-              "id": "b",
-              "text": "Monkey"
-            },
-            {
-              "id": "c",
-              "text": "Fox"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Tiger.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "pig",
+      "e": "🐷",
+      "meaning_hi": "सूअर",
+      "example": "A pig is a farm animal.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/pig.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐷"
+      }
     },
     {
-      "id": "animal_elephant",
-      "title": "Elephant",
-      "content": [
-        {
-          "type": "word",
-          "word": "Elephant",
-          "meaning": "हाथी",
-          "image": "images/animals/elephant.webp",
-          "pronunciation": "elephant",
-          "example": "An elephant is a very big animal. It has a long trunk.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/elephant.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/elephant.webp"
-          },
-          "sound_text": "An elephant trumpets."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_elephant_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/elephant.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/elephant.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Elephant"
-            },
-            {
-              "id": "b",
-              "text": "Horse"
-            },
-            {
-              "id": "c",
-              "text": "Rabbit"
-            },
-            {
-              "id": "d",
-              "text": "Monkey"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a elephant.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_elephant_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/elephant.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/elephant.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Elephant"
-            },
-            {
-              "id": "b",
-              "text": "Bear"
-            },
-            {
-              "id": "c",
-              "text": "Deer"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Elephant.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "fox",
+      "e": "🦊",
+      "meaning_hi": "लोमड़ी",
+      "example": "A fox has a bushy tail.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/fox.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦊"
+      }
     },
     {
-      "id": "animal_horse",
-      "title": "Horse",
-      "content": [
-        {
-          "type": "word",
-          "word": "Horse",
-          "meaning": "घोड़ा",
-          "image": "images/animals/horse.webp",
-          "pronunciation": "horse",
-          "example": "A horse can run fast.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/horse.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/horse.webp"
-          },
-          "sound_text": "A horse neighs."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_horse_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/horse.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/horse.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Horse"
-            },
-            {
-              "id": "b",
-              "text": "Rabbit"
-            },
-            {
-              "id": "c",
-              "text": "Monkey"
-            },
-            {
-              "id": "d",
-              "text": "Bear"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a horse.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_horse_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/horse.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/horse.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Horse"
-            },
-            {
-              "id": "b",
-              "text": "Fox"
-            },
-            {
-              "id": "c",
-              "text": "Giraffe"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Horse.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "bat",
+      "e": "🦇",
+      "meaning_hi": "चमगादड़",
+      "example": "A bat can fly at night.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/bat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦇"
+      }
     },
     {
-      "id": "animal_rabbit",
-      "title": "Rabbit",
-      "content": [
-        {
-          "type": "word",
-          "word": "Rabbit",
-          "meaning": "खरगोश",
-          "image": "images/animals/rabbit.webp",
-          "pronunciation": "rabbit",
-          "example": "A rabbit has long ears and can hop.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/rabbit.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/rabbit.webp"
-          },
-          "sound_text": "A rabbit hops."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_rabbit_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/rabbit.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/rabbit.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Rabbit"
-            },
-            {
-              "id": "b",
-              "text": "Monkey"
-            },
-            {
-              "id": "c",
-              "text": "Bear"
-            },
-            {
-              "id": "d",
-              "text": "Fox"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a rabbit.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_rabbit_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/rabbit.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/rabbit.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Rabbit"
-            },
-            {
-              "id": "b",
-              "text": "Deer"
-            },
-            {
-              "id": "c",
-              "text": "Zebra"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Rabbit.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "ant",
+      "e": "🐜",
+      "meaning_hi": "चींटी",
+      "example": "An ant is a very small insect.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/ant.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐜"
+      }
     },
     {
-      "id": "animal_monkey",
-      "title": "Monkey",
-      "content": [
-        {
-          "type": "word",
-          "word": "Monkey",
-          "meaning": "बंदर",
-          "image": "images/animals/monkey.webp",
-          "pronunciation": "monkey",
-          "example": "A monkey can climb trees.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/monkey.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/monkey.webp"
-          },
-          "sound_text": "A monkey chatters."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_monkey_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/monkey.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/monkey.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Monkey"
-            },
-            {
-              "id": "b",
-              "text": "Bear"
-            },
-            {
-              "id": "c",
-              "text": "Fox"
-            },
-            {
-              "id": "d",
-              "text": "Deer"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a monkey.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_monkey_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/monkey.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/monkey.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Monkey"
-            },
-            {
-              "id": "b",
-              "text": "Giraffe"
-            },
-            {
-              "id": "c",
-              "text": "Sheep"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Monkey.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "bee",
+      "e": "🐝",
+      "meaning_hi": "मधुमक्खी",
+      "example": "A bee makes honey.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/bee.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐝"
+      }
     },
     {
-      "id": "animal_bear",
-      "title": "Bear",
-      "content": [
-        {
-          "type": "word",
-          "word": "Bear",
-          "meaning": "भालू",
-          "image": "images/animals/bear.webp",
-          "pronunciation": "bear",
-          "example": "A bear is a strong wild animal.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/bear.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/bear.webp"
-          },
-          "sound_text": "A bear growls."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_bear_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/bear.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/bear.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Bear"
-            },
-            {
-              "id": "b",
-              "text": "Fox"
-            },
-            {
-              "id": "c",
-              "text": "Deer"
-            },
-            {
-              "id": "d",
-              "text": "Giraffe"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a bear.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_bear_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/bear.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/bear.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Bear"
-            },
-            {
-              "id": "b",
-              "text": "Zebra"
-            },
-            {
-              "id": "c",
-              "text": "Goat"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Bear.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "rat",
+      "e": "🐀",
+      "meaning_hi": "चूहा",
+      "example": "A rat is a small animal.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/rat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐀"
+      }
     },
     {
-      "id": "animal_fox",
-      "title": "Fox",
-      "content": [
-        {
-          "type": "word",
-          "word": "Fox",
-          "meaning": "लोमड़ी",
-          "image": "images/animals/fox.webp",
-          "pronunciation": "fox",
-          "example": "A fox has a bushy tail.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/fox.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/fox.webp"
-          },
-          "sound_text": "A fox makes a yelping sound."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_fox_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/fox.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/fox.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Fox"
-            },
-            {
-              "id": "b",
-              "text": "Deer"
-            },
-            {
-              "id": "c",
-              "text": "Giraffe"
-            },
-            {
-              "id": "d",
-              "text": "Zebra"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a fox.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_fox_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/fox.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/fox.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Fox"
-            },
-            {
-              "id": "b",
-              "text": "Sheep"
-            },
-            {
-              "id": "c",
-              "text": "Camel"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Fox.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "owl",
+      "e": "🦉",
+      "meaning_hi": "उल्लू",
+      "example": "An owl can see well at night.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/owl.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦉"
+      }
     },
     {
-      "id": "animal_deer",
-      "title": "Deer",
-      "content": [
-        {
-          "type": "word",
-          "word": "Deer",
-          "meaning": "हिरण",
-          "image": "images/animals/deer.webp",
-          "pronunciation": "deer",
-          "example": "A deer can run fast. Some deer have antlers.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/deer.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/deer.webp"
-          },
-          "sound_text": "A deer makes a soft call."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_deer_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/deer.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/deer.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Deer"
-            },
-            {
-              "id": "b",
-              "text": "Giraffe"
-            },
-            {
-              "id": "c",
-              "text": "Zebra"
-            },
-            {
-              "id": "d",
-              "text": "Sheep"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a deer.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_deer_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/deer.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/deer.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Deer"
-            },
-            {
-              "id": "b",
-              "text": "Goat"
-            },
-            {
-              "id": "c",
-              "text": "Dog"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Deer.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "fish",
+      "e": "🐟",
+      "meaning_hi": "मछली",
+      "example": "A fish lives in water.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/fish.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐟"
+      }
     },
     {
-      "id": "animal_giraffe",
-      "title": "Giraffe",
-      "content": [
-        {
-          "type": "word",
-          "word": "Giraffe",
-          "meaning": "जिराफ़",
-          "image": "images/animals/giraffe.webp",
-          "pronunciation": "giraffe",
-          "example": "A giraffe has a very long neck.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/giraffe.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/giraffe.webp"
-          },
-          "sound_text": "A giraffe makes soft sounds."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_giraffe_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/giraffe.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/giraffe.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Giraffe"
-            },
-            {
-              "id": "b",
-              "text": "Zebra"
-            },
-            {
-              "id": "c",
-              "text": "Sheep"
-            },
-            {
-              "id": "d",
-              "text": "Goat"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a giraffe.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_giraffe_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/giraffe.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/giraffe.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Giraffe"
-            },
-            {
-              "id": "b",
-              "text": "Camel"
-            },
-            {
-              "id": "c",
-              "text": "Cat"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Giraffe.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "duck",
+      "e": "🦆",
+      "meaning_hi": "बत्तख",
+      "example": "A duck can swim.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/duck.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦆"
+      }
     },
     {
-      "id": "animal_zebra",
-      "title": "Zebra",
-      "content": [
-        {
-          "type": "word",
-          "word": "Zebra",
-          "meaning": "ज़ेब्रा",
-          "image": "images/animals/zebra.webp",
-          "pronunciation": "zebra",
-          "example": "A zebra has black and white stripes.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/zebra.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/zebra.webp"
-          },
-          "sound_text": "A zebra brays."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_zebra_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/zebra.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/zebra.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Zebra"
-            },
-            {
-              "id": "b",
-              "text": "Sheep"
-            },
-            {
-              "id": "c",
-              "text": "Goat"
-            },
-            {
-              "id": "d",
-              "text": "Camel"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a zebra.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_zebra_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/zebra.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/zebra.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Zebra"
-            },
-            {
-              "id": "b",
-              "text": "Dog"
-            },
-            {
-              "id": "c",
-              "text": "Cow"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Zebra.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "frog",
+      "e": "🐸",
+      "meaning_hi": "मेंढक",
+      "example": "A frog can jump.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/frog.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐸"
+      }
     },
     {
-      "id": "animal_sheep",
-      "title": "Sheep",
-      "content": [
-        {
-          "type": "word",
-          "word": "Sheep",
-          "meaning": "भेड़",
-          "image": "images/animals/sheep.webp",
-          "pronunciation": "sheep",
-          "example": "A sheep has thick wool.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/sheep.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/sheep.webp"
-          },
-          "sound_text": "A sheep says baa."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_sheep_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/sheep.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/sheep.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Sheep"
-            },
-            {
-              "id": "b",
-              "text": "Goat"
-            },
-            {
-              "id": "c",
-              "text": "Camel"
-            },
-            {
-              "id": "d",
-              "text": "Dog"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a sheep.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_sheep_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/sheep.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/sheep.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Sheep"
-            },
-            {
-              "id": "b",
-              "text": "Cat"
-            },
-            {
-              "id": "c",
-              "text": "Lion"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Sheep.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "lion",
+      "e": "🦁",
+      "meaning_hi": "शेर",
+      "example": "A lion is a wild animal.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/lion.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦁"
+      }
     },
     {
-      "id": "animal_goat",
-      "title": "Goat",
-      "content": [
-        {
-          "type": "word",
-          "word": "Goat",
-          "meaning": "बकरी",
-          "image": "images/animals/goat.webp",
-          "pronunciation": "goat",
-          "example": "A goat can climb and gives us milk.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/goat.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/goat.webp"
-          },
-          "sound_text": "A goat says maa."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_goat_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/goat.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/goat.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Goat"
-            },
-            {
-              "id": "b",
-              "text": "Camel"
-            },
-            {
-              "id": "c",
-              "text": "Dog"
-            },
-            {
-              "id": "d",
-              "text": "Cat"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a goat.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_goat_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/goat.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/goat.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Goat"
-            },
-            {
-              "id": "b",
-              "text": "Cow"
-            },
-            {
-              "id": "c",
-              "text": "Tiger"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Goat.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "goat",
+      "e": "🐐",
+      "meaning_hi": "बकरी",
+      "example": "A goat can give us milk.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/goat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐐"
+      }
     },
     {
-      "id": "animal_camel",
-      "title": "Camel",
-      "content": [
-        {
-          "type": "word",
-          "word": "Camel",
-          "meaning": "ऊँट",
-          "image": "images/animals/camel.webp",
-          "pronunciation": "camel",
-          "example": "A camel can live in hot, dry places.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/camel.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "rotation_y": 0,
-            "fallback_image": "images/animals/camel.webp"
-          },
-          "sound_text": "A camel grunts."
-        }
-      ],
-      "activities": [
-        {
-          "id": "animal_camel_identify",
-          "type": "identify_3d_object",
-          "question": "What animal is this?",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/camel.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/camel.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Camel"
-            },
-            {
-              "id": "b",
-              "text": "Dog"
-            },
-            {
-              "id": "c",
-              "text": "Cat"
-            },
-            {
-              "id": "d",
-              "text": "Cow"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Great job! This is a camel.",
-          "wrong_feedback": "Try again. Look carefully at the 3D animal."
-        },
-        {
-          "id": "animal_camel_word",
-          "type": "select_word_for_3d",
-          "question": "Choose the correct name.",
-          "model_3d": {
-            "type": "glb",
-            "file": "models/animals/camel.glb",
-            "animation": "idle",
-            "scale": 1.0,
-            "fallback_image": "images/animals/camel.webp"
-          },
-          "options": [
-            {
-              "id": "a",
-              "text": "Camel"
-            },
-            {
-              "id": "b",
-              "text": "Lion"
-            },
-            {
-              "id": "c",
-              "text": "Elephant"
-            }
-          ],
-          "correct_answer": "a",
-          "correct_feedback": "Correct! Camel.",
-          "wrong_feedback": "Not quite. Try once more."
-        }
-      ]
+      "w": "crab",
+      "e": "🦀",
+      "meaning_hi": "केकड़ा",
+      "example": "A crab walks sideways.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/crab.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦀"
+      }
+    },
+    {
+      "w": "elephant",
+      "e": "🐘",
+      "meaning_hi": "हाथी",
+      "example": "An elephant has a long trunk.",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/elephant.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐘"
+      }
     }
-  ]
+  ],
+  "rhymes": [
+    {
+      "word": "cat",
+      "options": [
+        "hat",
+        "dog",
+        "sun"
+      ],
+      "answer": "hat"
+    },
+    {
+      "word": "dog",
+      "options": [
+        "log",
+        "cat",
+        "pen"
+      ],
+      "answer": "log"
+    },
+    {
+      "word": "hen",
+      "options": [
+        "ten",
+        "cow",
+        "cup"
+      ],
+      "answer": "ten"
+    },
+    {
+      "word": "pig",
+      "options": [
+        "wig",
+        "fox",
+        "bus"
+      ],
+      "answer": "wig"
+    },
+    {
+      "word": "fox",
+      "options": [
+        "box",
+        "owl",
+        "bed"
+      ],
+      "answer": "box"
+    },
+    {
+      "word": "bee",
+      "options": [
+        "tree",
+        "pig",
+        "car"
+      ],
+      "answer": "tree"
+    },
+    {
+      "word": "duck",
+      "options": [
+        "truck",
+        "frog",
+        "kite"
+      ],
+      "answer": "truck"
+    },
+    {
+      "word": "cow",
+      "options": [
+        "now",
+        "hen",
+        "map"
+      ],
+      "answer": "now"
+    },
+    {
+      "word": "goat",
+      "options": [
+        "boat",
+        "lion",
+        "egg"
+      ],
+      "answer": "boat"
+    },
+    {
+      "word": "crab",
+      "options": [
+        "cab",
+        "bat",
+        "jug"
+      ],
+      "answer": "cab"
+    }
+  ],
+  "questions": [
+    {
+      "id": "animal_3d_cat_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/cat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐱"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cat"
+        },
+        {
+          "id": "b",
+          "text": "dog"
+        },
+        {
+          "id": "c",
+          "text": "pig"
+        },
+        {
+          "id": "d",
+          "text": "bee"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a cat.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_dog_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/dog.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐶"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "dog"
+        },
+        {
+          "id": "b",
+          "text": "hen"
+        },
+        {
+          "id": "c",
+          "text": "fox"
+        },
+        {
+          "id": "d",
+          "text": "rat"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a dog.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_hen_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/hen.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐔"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "hen"
+        },
+        {
+          "id": "b",
+          "text": "cow"
+        },
+        {
+          "id": "c",
+          "text": "bat"
+        },
+        {
+          "id": "d",
+          "text": "owl"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a hen.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_cow_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/cow.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐮"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cow"
+        },
+        {
+          "id": "b",
+          "text": "pig"
+        },
+        {
+          "id": "c",
+          "text": "ant"
+        },
+        {
+          "id": "d",
+          "text": "fish"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a cow.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_pig_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/pig.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐷"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pig"
+        },
+        {
+          "id": "b",
+          "text": "fox"
+        },
+        {
+          "id": "c",
+          "text": "bee"
+        },
+        {
+          "id": "d",
+          "text": "duck"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a pig.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_fox_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/fox.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦊"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fox"
+        },
+        {
+          "id": "b",
+          "text": "bat"
+        },
+        {
+          "id": "c",
+          "text": "rat"
+        },
+        {
+          "id": "d",
+          "text": "frog"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a fox.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_bat_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/bat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦇"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "bat"
+        },
+        {
+          "id": "b",
+          "text": "ant"
+        },
+        {
+          "id": "c",
+          "text": "owl"
+        },
+        {
+          "id": "d",
+          "text": "lion"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a bat.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_ant_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/ant.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐜"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "ant"
+        },
+        {
+          "id": "b",
+          "text": "bee"
+        },
+        {
+          "id": "c",
+          "text": "fish"
+        },
+        {
+          "id": "d",
+          "text": "goat"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a ant.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_bee_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/bee.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐝"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "bee"
+        },
+        {
+          "id": "b",
+          "text": "rat"
+        },
+        {
+          "id": "c",
+          "text": "duck"
+        },
+        {
+          "id": "d",
+          "text": "crab"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a bee.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_rat_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/rat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐀"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "rat"
+        },
+        {
+          "id": "b",
+          "text": "owl"
+        },
+        {
+          "id": "c",
+          "text": "frog"
+        },
+        {
+          "id": "d",
+          "text": "elephant"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a rat.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_owl_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/owl.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦉"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "owl"
+        },
+        {
+          "id": "b",
+          "text": "fish"
+        },
+        {
+          "id": "c",
+          "text": "lion"
+        },
+        {
+          "id": "d",
+          "text": "cat"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a owl.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_fish_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/fish.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fish"
+        },
+        {
+          "id": "b",
+          "text": "duck"
+        },
+        {
+          "id": "c",
+          "text": "goat"
+        },
+        {
+          "id": "d",
+          "text": "dog"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a fish.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_duck_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/duck.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦆"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "duck"
+        },
+        {
+          "id": "b",
+          "text": "frog"
+        },
+        {
+          "id": "c",
+          "text": "crab"
+        },
+        {
+          "id": "d",
+          "text": "hen"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a duck.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_frog_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/frog.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐸"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "frog"
+        },
+        {
+          "id": "b",
+          "text": "lion"
+        },
+        {
+          "id": "c",
+          "text": "elephant"
+        },
+        {
+          "id": "d",
+          "text": "cow"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a frog.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_lion_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/lion.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦁"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "lion"
+        },
+        {
+          "id": "b",
+          "text": "goat"
+        },
+        {
+          "id": "c",
+          "text": "cat"
+        },
+        {
+          "id": "d",
+          "text": "pig"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a lion.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_goat_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/goat.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐐"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "goat"
+        },
+        {
+          "id": "b",
+          "text": "crab"
+        },
+        {
+          "id": "c",
+          "text": "dog"
+        },
+        {
+          "id": "d",
+          "text": "fox"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a goat.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_crab_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/crab.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🦀"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "crab"
+        },
+        {
+          "id": "b",
+          "text": "elephant"
+        },
+        {
+          "id": "c",
+          "text": "hen"
+        },
+        {
+          "id": "d",
+          "text": "bat"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a crab.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    },
+    {
+      "id": "animal_3d_elephant_identify",
+      "type": "identify_3d_object",
+      "question": "What animal is this?",
+      "model_3d": {
+        "type": "glb",
+        "file": "models/animals/elephant.glb",
+        "animation": "idle",
+        "scale": 1,
+        "fallback_emoji": "🐘"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "elephant"
+        },
+        {
+          "id": "b",
+          "text": "cat"
+        },
+        {
+          "id": "c",
+          "text": "cow"
+        },
+        {
+          "id": "d",
+          "text": "ant"
+        }
+      ],
+      "correct_answer": "a",
+      "correct_feedback": "Well done! This is a elephant.",
+      "wrong_feedback": "Try again. Look carefully at the animal."
+    }
+  ],
+  "content_version": 2
 }
