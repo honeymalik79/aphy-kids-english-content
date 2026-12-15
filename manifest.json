@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_release": "1.0.0",
-  "published_at": "2026-12-14",
+  "content_release": "1.0.1",
+  "published_at": "2026-12-15",
   "minimum_app_version_code": 1,
   "files": [
     {
@@ -18,9 +18,9 @@
     },
     {
       "path": "Class-1/themes/01_animals.json",
-      "version": 3,
-      "sha256": "c11fe885306d1c57205abcd17e1d2b18652aa286059ee3f251b0a0e1629ccd5e",
-      "size": 2462
+      "version": 4,
+      "sha256": "4aeb629065cd5eac57fe7c0f16007676a54f01be59ec8ee4e514ce71b695611c",
+      "size": 2515
     },
     {
       "path": "Class-1/themes/02_alphabet.json",
