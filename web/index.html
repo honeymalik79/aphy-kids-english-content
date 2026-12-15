@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#fff8ec">
+  <title>Aphy Kids English</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="homeButton" aria-label="Go to home">
+        <span class="brand-mark">A</span><span><strong>Aphy Kids</strong><small>ENGLISH WORLD</small></span>
+      </button>
+      <div class="student-chip"><span id="avatar">🦁</span><span id="studentName">Little Learner</span></div>
+    </header>
+
+    <main id="app" class="main-content" aria-live="polite">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">LET'S LEARN & PLAY</div>
+          <h1>Hello, <span id="heroName">friend</span>! <span class="wave">👋</span></h1>
+          <p>Explore, discover and grow your English skills every day.</p>
+          <div class="stats-row">
+            <div class="stat"><span>⭐</span><strong id="starCount">0</strong><small>Stars</small></div>
+            <div class="stat"><span>🔥</span><strong id="streakCount">0</strong><small>Day streak</small></div>
+          </div>
+        </div>
+        <div class="hero-mascot" aria-hidden="true"><div class="mascot-orbit orbit-one">✨</div><div class="mascot-face">🐻</div><div class="mascot-orbit orbit-two">⭐</div></div>
+      </section>
+
+      <div class="section-heading"><div><span class="eyebrow">YOUR LEARNING WORLD</span><h2>Choose what to learn</h2></div><span class="heading-sparkle">✦</span></div>
+      <section class="area-grid" id="areaGrid">
+        <button class="area-card area-vocab" data-area="vocabulary"><span class="area-icon">🧸</span><span class="area-title">Vocabulary</span><span class="area-desc">Words, pictures and 3D animals</span><span class="area-arrow">›</span></button>
+        <button class="area-card area-reading" data-area="reading"><span class="area-icon">📚</span><span class="area-title">Reading</span><span class="area-desc">Stories and comprehension</span><span class="area-arrow">›</span></button>
+        <button class="area-card area-phonics" data-area="phonics"><span class="area-icon">🔤</span><span class="area-title">Phonics</span><span class="area-desc">Letters, sounds and blending</span><span class="area-arrow">›</span></button>
+        <button class="area-card area-grammar" data-area="grammar"><span class="area-icon">🧩</span><span class="area-title">Grammar</span><span class="area-desc">Build correct sentences</span><span class="area-arrow">›</span></button>
+        <button class="area-card area-writing" data-area="writing"><span class="area-icon">✏️</span><span class="area-title">Writing</span><span class="area-desc">Words and guided writing</span><span class="area-arrow">›</span></button>
+        <button class="area-card area-speaking" data-area="speaking"><span class="area-icon">🎧</span><span class="area-title">Speaking & Listening</span><span class="area-desc">Listen, say and practise</span><span class="area-arrow">›</span></button>
+        <button class="area-card area-practice" data-area="practice"><span class="area-icon">🏆</span><span class="area-title">Practice Zone</span><span class="area-desc">Revision and fun challenges</span><span class="area-arrow">›</span></button>
+      </section>
+      <footer class="home-footer"><span>🌈 Small steps make big progress.</span><button id="parentButton" class="parent-link">Parents & Teachers</button></footer>
+    </main>
+  </div>
+  <script src="glb-viewer.js"></script>
+  <script src="vocabulary-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

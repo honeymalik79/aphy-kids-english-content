@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_release": "1.0.3",
-  "published_at": "2026-12-15",
+  "content_release": "1.0.4",
+  "published_at": "2026-12-15T18:00:12.929Z",
   "minimum_app_version_code": 1,
   "files": [
     {
@@ -141,6 +141,66 @@
       "version": 1,
       "sha256": "4aeb629065cd5eac57fe7c0f16007676a54f01be59ec8ee4e514ce71b695611c",
       "size": 2515
+    },
+    {
+      "path": "web/app.js",
+      "version": 1,
+      "sha256": "cbd421dc992be9592209eb7b274d05f79c58710d4756c74cf41a742b526acda3",
+      "size": 19743
+    },
+    {
+      "path": "web/assets/models/cat.glb",
+      "version": 1,
+      "sha256": "c8245354fa7bfb00304502cf7ad06cdc5f71a197d363741d56beeb22cc518426",
+      "size": 89336
+    },
+    {
+      "path": "web/assets/models/cow.glb",
+      "version": 1,
+      "sha256": "9d8235a52e6869eb352bdefd92000fef5bab602fba42943aeb083044b929746f",
+      "size": 79188
+    },
+    {
+      "path": "web/assets/models/dog.glb",
+      "version": 1,
+      "sha256": "cb16088e7dd343e5a6baff24af9b607e2a2dd823196a20b0538d91768161f6f5",
+      "size": 130136
+    },
+    {
+      "path": "web/assets/models/elephant.glb",
+      "version": 1,
+      "sha256": "484ee2e32d2ac532b98846909b9c18773dfc359722c34de583ff85ecff0b37b7",
+      "size": 91028
+    },
+    {
+      "path": "web/assets/models/lion.glb",
+      "version": 1,
+      "sha256": "70800a044c39350f762b765bbdcbd6f2d88d0f31b04623166a2699c9ddfeb7b4",
+      "size": 104888
+    },
+    {
+      "path": "web/glb-viewer.js",
+      "version": 1,
+      "sha256": "9ced8465c958072ce9bbc05586a89efa3339b41c0d5a2541abf9ed3335c39f75",
+      "size": 13203
+    },
+    {
+      "path": "web/index.html",
+      "version": 1,
+      "sha256": "4294a48d9c3d37726b18e2bd8fc1559e04e57da5498dc62c3ae5d74927f7d71a",
+      "size": 3802
+    },
+    {
+      "path": "web/styles.css",
+      "version": 1,
+      "sha256": "9601d3cfcb845316f0601b94f6ff2ff158993cd316213ba0847ef95dfc98df8e",
+      "size": 10530
+    },
+    {
+      "path": "web/vocabulary-data.js",
+      "version": 1,
+      "sha256": "8edbe15f4bc89aac01a5a85b8f8e1d8c9efe4405c5de0349031b9516e1cf8a95",
+      "size": 12644
     }
   ]
 }
