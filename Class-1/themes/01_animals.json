@@ -1,173 +1,174 @@
 {
-  "id": "cars",
-  "title": "Cars and Vehicles",
-  "emoji": "🚗",
-  "color": "#4D96FF",
-  "note": "SAMPLE content written for this app. Original content for beginner learners. A teacher must review every word and rhyme before release.",
+  "id": "animals",
+  "title": "Animals",
+  "emoji": "🐶",
+  "color": "#FF8A5B",
+  "note": "SAMPLE content written for this app. Original, not copied from any textbook. A teacher must review every word and rhyme before release.",
   "words": [
     {
-      "w": "car",
-      "e": "🚗"
+      "w": "cat",
+      "e": "🐱"
     },
     {
-      "w": "van",
-      "e": "🚐"
+      "w": "dog",
+      "e": "🐶"
     },
     {
-      "w": "bus",
-      "e": "🚌"
+      "w": "hen",
+      "e": "🐔"
     },
     {
-      "w": "jeep",
-      "e": "🚙"
+      "w": "cow",
+      "e": "🐮"
     },
     {
-      "w": "taxi",
-      "e": "🚕"
+      "w": "pig",
+      "e": "🐷"
     },
     {
-      "w": "truck",
-      "e": "🚚"
+      "w": "fox",
+      "e": "🦊"
     },
     {
-      "w": "bike",
-      "e": "🏍️"
+      "w": "bat",
+      "e": "🦇"
     },
     {
-      "w": "train",
-      "e": "🚆"
+      "w": "ant",
+      "e": "🐜"
     },
     {
-      "w": "boat",
-      "e": "🚤"
+      "w": "bee",
+      "e": "🐝"
     },
     {
-      "w": "ship",
-      "e": "🚢"
+      "w": "rat",
+      "e": "🐀"
     },
     {
-      "w": "plane",
-      "e": "✈️"
+      "w": "owl",
+      "e": "🦉"
     },
     {
-      "w": "scooter",
-      "e": "🛵"
+      "w": "fish",
+      "e": "🐟"
     },
     {
-      "w": "cycle",
-      "e": "🚲"
+      "w": "duck",
+      "e": "🦆"
     },
     {
-      "w": "tractor",
-      "e": "🚜"
+      "w": "frog",
+      "e": "🐸"
     },
     {
-      "w": "auto",
-      "e": "🛺"
+      "w": "lion",
+      "e": "🦁"
     },
     {
-      "w": "ambulance",
-      "e": "🚑"
+      "w": "goat",
+      "e": "🐐"
     },
     {
-      "w": "firetruck",
-      "e": "🚒"
+      "w": "crab",
+      "e": "🦀"
     },
     {
-      "w": "helicopter",
-      "e": "🚁"
+      "w": "elephant", 
+      "e": "🐘"
     }
+    
   ],
   "rhymes": [
     {
-      "word": "car",
+      "word": "cat",
       "options": [
-        "star",
-        "bus",
-        "pen"
-      ],
-      "answer": "star"
-    },
-    {
-      "word": "van",
-      "options": [
-        "fan",
+        "hat",
         "dog",
-        "cup"
-      ],
-      "answer": "fan"
-    },
-    {
-      "word": "bus",
-      "options": [
-        "plus",
-        "cat",
         "sun"
       ],
-      "answer": "plus"
+      "answer": "hat"
     },
     {
-      "word": "jeep",
+      "word": "dog",
       "options": [
-        "sheep",
-        "box",
-        "hen"
+        "log",
+        "cat",
+        "pen"
       ],
-      "answer": "sheep"
+      "answer": "log"
     },
     {
-      "word": "truck",
+      "word": "hen",
       "options": [
-        "duck",
-        "fish",
+        "ten",
+        "cow",
+        "cup"
+      ],
+      "answer": "ten"
+    },
+    {
+      "word": "pig",
+      "options": [
+        "wig",
+        "fox",
+        "bus"
+      ],
+      "answer": "wig"
+    },
+    {
+      "word": "fox",
+      "options": [
+        "box",
+        "owl",
         "bed"
       ],
-      "answer": "duck"
+      "answer": "box"
     },
     {
-      "word": "bike",
+      "word": "bee",
       "options": [
-        "hike",
-        "cow",
+        "tree",
+        "pig",
+        "car"
+      ],
+      "answer": "tree"
+    },
+    {
+      "word": "duck",
+      "options": [
+        "truck",
+        "frog",
+        "kite"
+      ],
+      "answer": "truck"
+    },
+    {
+      "word": "cow",
+      "options": [
+        "now",
+        "hen",
         "map"
       ],
-      "answer": "hike"
+      "answer": "now"
     },
     {
-      "word": "train",
+      "word": "goat",
       "options": [
-        "rain",
-        "fox",
-        "hat"
+        "boat",
+        "lion",
+        "egg"
       ],
-      "answer": "rain"
+      "answer": "boat"
     },
     {
-      "word": "boat",
+      "word": "crab",
       "options": [
-        "goat",
-        "pig",
-        "pen"
+        "cab",
+        "bat",
+        "jug"
       ],
-      "answer": "goat"
-    },
-    {
-      "word": "ship",
-      "options": [
-        "tip",
-        "car",
-        "sun"
-      ],
-      "answer": "tip"
-    },
-    {
-      "word": "plane",
-      "options": [
-        "crane",
-        "dog",
-        "cup"
-      ],
-      "answer": "crane"
+      "answer": "cab"
     }
   ]
 }
