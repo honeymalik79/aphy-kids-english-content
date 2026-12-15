@@ -18,9 +18,9 @@
     },
     {
       "path": "Class-1/themes/01_animals.json",
-      "version": 2,
-      "sha256": "be0bc19c3925ca40f5287d03abbb9506881751d4001ce78becf6d796739865c9",
-      "size": 2443
+      "version": 3,
+      "sha256": "c11fe885306d1c57205abcd17e1d2b18652aa286059ee3f251b0a0e1629ccd5e",
+      "size": 2462
     },
     {
       "path": "Class-1/themes/02_alphabet.json",
