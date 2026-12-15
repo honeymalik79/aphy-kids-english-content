@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_release": "1.0.1",
+  "content_release": "1.0.2",
   "published_at": "2026-12-15",
   "minimum_app_version_code": 1,
   "files": [
@@ -135,6 +135,12 @@
       "version": 1,
       "sha256": "01721b86fb10d93bae037cd887aae8f3f766bdb1849c12b4a95c09b1e6e0134f",
       "size": 1310
+    },
+    {
+      "path": "Class-1/themes/cars.json",
+      "version": 1,
+      "sha256": "4aeb629065cd5eac57fe7c0f16007676a54f01be59ec8ee4e514ce71b695611c",
+      "size": 2515
     }
   ]
 }
