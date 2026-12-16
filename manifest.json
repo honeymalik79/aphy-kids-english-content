@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_release": "1.0.4",
-  "published_at": "2026-12-15T18:00:12.929Z",
+  "content_release": "1.0.5",
+  "published_at": "2026-12-16T05:31:06.390Z",
   "minimum_app_version_code": 1,
   "files": [
     {
@@ -186,9 +186,9 @@
     },
     {
       "path": "web/index.html",
-      "version": 1,
-      "sha256": "4294a48d9c3d37726b18e2bd8fc1559e04e57da5498dc62c3ae5d74927f7d71a",
-      "size": 3802
+      "version": 2,
+      "sha256": "acbc9758d1d8395f204ba8e6f9e2b6343755e0b4fce3d0ed32ef85456a769ad4",
+      "size": 6869
     },
     {
       "path": "web/styles.css",
