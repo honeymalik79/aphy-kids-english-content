@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "content_release": "1.0.5",
-  "published_at": "2026-12-16T05:31:06.390Z",
+  "content_release": "1.0.6",
+  "published_at": "2026-12-16T05:40:54.326Z",
   "minimum_app_version_code": 1,
   "files": [
     {
@@ -144,9 +144,9 @@
     },
     {
       "path": "web/app.js",
-      "version": 1,
-      "sha256": "cbd421dc992be9592209eb7b274d05f79c58710d4756c74cf41a742b526acda3",
-      "size": 19743
+      "version": 2,
+      "sha256": "07538731a2b41fc758b03a57f6db35f2eae3b8c5b0746b901bcefaaf162621f3",
+      "size": 20851
     },
     {
       "path": "web/assets/models/cat.glb",

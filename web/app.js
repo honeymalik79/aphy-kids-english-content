@@ -2,7 +2,11 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const root = $('app');
-  const state = { view:'home', theme:null, wordIndex:0, question:0, correct:0, roundDone:false, viewer:null, depth:0, quizSet:[] };
+  // Keep a clean copy of the original dashboard markup. Returning home should
+  // restore this view in-place; reloading the whole WebView can strand the user
+  // on the same page or interrupt the native navigation-depth update.
+  const homeMarkup = root ? root.innerHTML : '';
+  const state = { view:'home', theme:null, wordIndex:0, question:0, correct:0, roundDone:false, viewer:null, depth:0, quizSet:[], quizReturnView:'theme' };
   const native = window.AphyAndroid || null;
   const themes = window.APHY_VOCABULARY || [];
   const modelFiles = { dog:'dog.glb', cat:'cat.glb', cow:'cow.glb', lion:'lion.glb', elephant:'elephant.glb' };
@@ -43,10 +47,12 @@
     return `<div class="page-head"><button class="back-button" data-action="back" aria-label="Back">‹</button><div><h1 class="page-title">${title}</h1><p class="page-subtitle">${subtitle}</p></div></div>`;
   }
   function renderHome() {
+    disposeViewer();
+    // Restore the dashboard without reloading the document. This keeps the
+    // delegated click handlers alive and works the same for downloaded HTML
+    // content and the bundled APK version.
+    if (!root.querySelector('.hero')) root.innerHTML = homeMarkup;
     updateStudent();
-    // The home page is the bundled HTML entry screen; reload it only once per app session.
-    if (root.querySelector('.hero')) return;
-    location.reload();
   }
   function disposeViewer() {
     if (state.viewer) { state.viewer.dispose(); state.viewer = null; }
@@ -101,9 +107,10 @@
   function startQuiz(practice) {
     if (!state.theme) state.theme = themes.find(t => t.id === 'animals') || themes[0];
     state.question = 0; state.correct = 0; state.roundDone = false; state.answered = false;
+    state.quizReturnView = practice ? 'home' : 'theme';
     const total = Math.min(8, state.theme.words.length);
     state.quizSet = shuffled(state.theme.words.map((_,i)=>i)).slice(0,total);
-    state.view = 'quiz'; state.depth = 3; navDepth(); renderQuestion();
+    state.view = 'quiz'; state.depth = practice ? 1 : 3; navDepth(); renderQuestion();
   }
   function letterOptions(answer) {
     const alphabet = 'abcdefghijklmnopqrstuvwxyz'.split('').filter(x=>x!==answer);
@@ -168,11 +175,22 @@
     root.innerHTML = `<div class="panel result-card"><div class="result-emoji">${stars===3?'🏆':stars===2?'🌟':'💛'}</div><h2>Well done!</h2><p>You answered ${state.correct} out of ${state.quizSet.length} questions correctly in ${state.theme.title}.</p><div style="font-size:30px;color:#f5b94e;margin:14px">${'★'.repeat(stars)}${'☆'.repeat(3-stars)}</div><button class="primary-button wide-button" data-action="retry">Play again</button><button class="secondary-button wide-button" data-action="back-to-theme">Back to words</button><button class="secondary-button wide-button" data-action="home">Back to dashboard</button></div>`;
   }
   function appBack() {
-    if (state.view === 'quiz' || state.view === 'word') {
+    // Practice Zone starts its quiz from the dashboard, so Back must return
+    // there. A quiz launched from a theme returns to that theme instead.
+    if (state.view === 'quiz') {
+      if (state.quizReturnView === 'home') { setView('home'); return true; }
       if (state.theme) { disposeViewer(); state.view = 'theme'; state.depth = 2; navDepth(); renderTheme(); return true; }
+      setView('home');
+      return true;
+    }
+    if (state.view === 'word') {
+      if (state.theme) { disposeViewer(); state.view = 'theme'; state.depth = 2; navDepth(); renderTheme(); return true; }
+      setView('vocabulary');
+      return true;
     }
     if (state.view === 'theme') { setView('vocabulary'); return true; }
-    if (state.view === 'vocabulary') { setView('home'); return true; }
+    // Every top-level learning section (Vocabulary, Reading, Phonics,
+    // Grammar, Writing, Speaking and Practice) returns to the dashboard.
     if (state.view !== 'home') { setView('home'); return true; }
     return false;
   }
@@ -199,11 +217,11 @@
       const actionElement = e.target.closest('[data-action]');
       const action = actionElement ? actionElement.dataset.action : null;
       if (!action) return;
+      if (action==='back') { e.preventDefault(); e.stopPropagation(); appBack(); return; }
       if (action==='home') setView('home');
-      if (action==='back') appBack();
       if (action==='back-to-theme') { state.view='theme'; state.depth=2; navDepth(); renderTheme(); }
       if (action==='start-theme-quiz') startQuiz(false);
-      if (action==='retry') startQuiz(false);
+      if (action==='retry') startQuiz(state.quizReturnView === 'home');
       if (action==='previous-word') openWord(state.wordIndex-1);
       if (action==='next-word') openWord(state.wordIndex+1);
       if (action==='speak-word' && state.theme) say(state.theme.words[state.wordIndex].w);
